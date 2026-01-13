@@ -60,7 +60,7 @@ function App() {
               </div>
               
               <a
-                href="https://github.com"
+                href="https://github.com/st-phuocpham/aws-iam-explorer"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center px-3 py-2 text-sm bg-slate-700 hover:bg-slate-600 text-slate-300 rounded-lg transition-colors"
