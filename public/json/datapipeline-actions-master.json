@@ -1,0 +1,23 @@
+{
+    "datapipeline:ActivatePipeline": "/json/datapipeline/ActivatePipeline.json",
+    "datapipeline:AddTags": "/json/datapipeline/AddTags.json",
+    "datapipeline:CreatePipeline": "/json/datapipeline/CreatePipeline.json",
+    "datapipeline:DeactivatePipeline": "/json/datapipeline/DeactivatePipeline.json",
+    "datapipeline:DeletePipeline": "/json/datapipeline/DeletePipeline.json",
+    "datapipeline:DescribeObjects": "/json/datapipeline/DescribeObjects.json",
+    "datapipeline:DescribePipelines": "/json/datapipeline/DescribePipelines.json",
+    "datapipeline:EvaluateExpression": "/json/datapipeline/EvaluateExpression.json",
+    "datapipeline:GetAccountLimits": "/json/datapipeline/GetAccountLimits.json",
+    "datapipeline:GetPipelineDefinition": "/json/datapipeline/GetPipelineDefinition.json",
+    "datapipeline:ListPipelines": "/json/datapipeline/ListPipelines.json",
+    "datapipeline:PollForTask": "/json/datapipeline/PollForTask.json",
+    "datapipeline:PutAccountLimits": "/json/datapipeline/PutAccountLimits.json",
+    "datapipeline:PutPipelineDefinition": "/json/datapipeline/PutPipelineDefinition.json",
+    "datapipeline:QueryObjects": "/json/datapipeline/QueryObjects.json",
+    "datapipeline:RemoveTags": "/json/datapipeline/RemoveTags.json",
+    "datapipeline:ReportTaskProgress": "/json/datapipeline/ReportTaskProgress.json",
+    "datapipeline:ReportTaskRunnerHeartbeat": "/json/datapipeline/ReportTaskRunnerHeartbeat.json",
+    "datapipeline:SetStatus": "/json/datapipeline/SetStatus.json",
+    "datapipeline:SetTaskStatus": "/json/datapipeline/SetTaskStatus.json",
+    "datapipeline:ValidatePipelineDefinition": "/json/datapipeline/ValidatePipelineDefinition.json"
+}

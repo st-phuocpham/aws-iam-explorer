@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:codepipeline:${Region}:${Account}:actiontype:${Owner}/${Category}/${Provider}/${Version}",
+        "arn:${Partition}:codepipeline:${Region}:${Account}:${PipelineName}",
+        "arn:${Partition}:codepipeline:${Region}:${Account}:webhook:${WebhookName}"
+    ]
+}

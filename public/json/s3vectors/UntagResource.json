@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:s3vectors:${Region}:${Account}:bucket/${BucketName}/index/${IndexName}",
+        "arn:${Partition}:s3vectors:${Region}:${Account}:bucket/${BucketName}"
+    ]
+}

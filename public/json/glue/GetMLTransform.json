@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:mlTransform/${TransformId}"
+    ]
+}

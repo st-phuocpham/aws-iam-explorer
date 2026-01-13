@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:m2:${Region}:${Account}:app/${ApplicationId}"
+    ]
+}

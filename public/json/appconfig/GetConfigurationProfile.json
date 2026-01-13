@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:appconfig:${Region}:${Account}:application/${ApplicationId}",
+        "arn:${Partition}:appconfig:${Region}:${Account}:application/${ApplicationId}/configurationprofile/${ConfigurationProfileId}"
+    ]
+}

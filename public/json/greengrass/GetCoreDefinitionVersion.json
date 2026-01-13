@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:greengrass:${Region}:${Account}:/greengrass/definition/cores/${CoreDefinitionId}",
+        "arn:${Partition}:greengrass:${Region}:${Account}:/greengrass/definition/cores/${CoreDefinitionId}/versions/${VersionId}"
+    ]
+}

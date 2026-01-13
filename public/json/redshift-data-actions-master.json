@@ -1,0 +1,13 @@
+{
+    "redshift-data:BatchExecuteStatement": "/json/redshift-data/BatchExecuteStatement.json",
+    "redshift-data:CancelStatement": "/json/redshift-data/CancelStatement.json",
+    "redshift-data:DescribeStatement": "/json/redshift-data/DescribeStatement.json",
+    "redshift-data:DescribeTable": "/json/redshift-data/DescribeTable.json",
+    "redshift-data:ExecuteStatement": "/json/redshift-data/ExecuteStatement.json",
+    "redshift-data:GetStagingBucketLocation": "/json/redshift-data/GetStagingBucketLocation.json",
+    "redshift-data:GetStatementResult": "/json/redshift-data/GetStatementResult.json",
+    "redshift-data:ListDatabases": "/json/redshift-data/ListDatabases.json",
+    "redshift-data:ListSchemas": "/json/redshift-data/ListSchemas.json",
+    "redshift-data:ListStatements": "/json/redshift-data/ListStatements.json",
+    "redshift-data:ListTables": "/json/redshift-data/ListTables.json"
+}

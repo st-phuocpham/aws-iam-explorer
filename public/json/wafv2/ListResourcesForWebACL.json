@@ -1,0 +1,10 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:wafv2:${Region}:${Account}:${Scope}/webacl/${Name}/${Id}",
+        "arn:${Partition}:amplify:${Region}:${Account}:apps/${AppId}",
+        "arn:${Partition}:apprunner:${Region}:${Account}:service/${ServiceName}/${ServiceId}",
+        "arn:${Partition}:cognito-idp:${Region}:${Account}:userpool/${UserPoolId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:verified-access-instance/${VerifiedAccessInstanceId}"
+    ]
+}

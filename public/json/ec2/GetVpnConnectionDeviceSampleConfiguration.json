@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-connection/${VpnConnectionId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-connection-device-type/${VpnConnectionDeviceTypeId}"
+    ]
+}

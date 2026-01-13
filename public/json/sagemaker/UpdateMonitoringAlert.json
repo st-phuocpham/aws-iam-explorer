@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:sagemaker:${Region}:${Account}:monitoring-schedule/${MonitoringScheduleName}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:monitoring-schedule/${MonitoringScheduleName}/alert/${MonitoringScheduleAlertName}"
+    ]
+}

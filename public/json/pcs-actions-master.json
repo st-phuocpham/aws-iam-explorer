@@ -1,0 +1,22 @@
+{
+    "pcs:AllowVendedLogDeliveryForResource": "/json/pcs/AllowVendedLogDeliveryForResource.json",
+    "pcs:CreateCluster": "/json/pcs/CreateCluster.json",
+    "pcs:CreateComputeNodeGroup": "/json/pcs/CreateComputeNodeGroup.json",
+    "pcs:CreateQueue": "/json/pcs/CreateQueue.json",
+    "pcs:DeleteCluster": "/json/pcs/DeleteCluster.json",
+    "pcs:DeleteComputeNodeGroup": "/json/pcs/DeleteComputeNodeGroup.json",
+    "pcs:DeleteQueue": "/json/pcs/DeleteQueue.json",
+    "pcs:GetCluster": "/json/pcs/GetCluster.json",
+    "pcs:GetComputeNodeGroup": "/json/pcs/GetComputeNodeGroup.json",
+    "pcs:GetQueue": "/json/pcs/GetQueue.json",
+    "pcs:ListClusters": "/json/pcs/ListClusters.json",
+    "pcs:ListComputeNodeGroups": "/json/pcs/ListComputeNodeGroups.json",
+    "pcs:ListQueues": "/json/pcs/ListQueues.json",
+    "pcs:ListTagsForResource": "/json/pcs/ListTagsForResource.json",
+    "pcs:RegisterComputeNodeGroupInstance": "/json/pcs/RegisterComputeNodeGroupInstance.json",
+    "pcs:TagResource": "/json/pcs/TagResource.json",
+    "pcs:UntagResource": "/json/pcs/UntagResource.json",
+    "pcs:UpdateCluster": "/json/pcs/UpdateCluster.json",
+    "pcs:UpdateComputeNodeGroup": "/json/pcs/UpdateComputeNodeGroup.json",
+    "pcs:UpdateQueue": "/json/pcs/UpdateQueue.json"
+}

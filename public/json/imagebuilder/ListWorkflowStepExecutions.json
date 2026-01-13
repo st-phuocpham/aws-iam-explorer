@@ -1,0 +1,6 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:imagebuilder:${Region}:${Account}:workflow-execution/${WorkflowExecutionId}"
+    ]
+}

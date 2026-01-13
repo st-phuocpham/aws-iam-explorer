@@ -1,0 +1,6 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:elasticfilesystem:${Region}:${Account}:file-system/${FileSystemId}"
+    ]
+}

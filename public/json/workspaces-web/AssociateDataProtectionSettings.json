@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:dataProtectionSettings/${DataProtectionSettingsId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:portal/${PortalId}"
+    ]
+}

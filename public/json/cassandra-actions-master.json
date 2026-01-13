@@ -1,0 +1,23 @@
+{
+    "cassandra:Alter": "/json/cassandra/Alter.json",
+    "cassandra:AlterMultiRegionResource": "/json/cassandra/AlterMultiRegionResource.json",
+    "cassandra:Create": "/json/cassandra/Create.json",
+    "cassandra:CreateMultiRegionResource": "/json/cassandra/CreateMultiRegionResource.json",
+    "cassandra:Drop": "/json/cassandra/Drop.json",
+    "cassandra:DropMultiRegionResource": "/json/cassandra/DropMultiRegionResource.json",
+    "cassandra:GetRecords": "/json/cassandra/GetRecords.json",
+    "cassandra:GetShardIterator": "/json/cassandra/GetShardIterator.json",
+    "cassandra:GetStream": "/json/cassandra/GetStream.json",
+    "cassandra:ListStreams": "/json/cassandra/ListStreams.json",
+    "cassandra:Modify": "/json/cassandra/Modify.json",
+    "cassandra:ModifyMultiRegionResource": "/json/cassandra/ModifyMultiRegionResource.json",
+    "cassandra:Restore": "/json/cassandra/Restore.json",
+    "cassandra:RestoreMultiRegionTable": "/json/cassandra/RestoreMultiRegionTable.json",
+    "cassandra:Select": "/json/cassandra/Select.json",
+    "cassandra:SelectMultiRegionResource": "/json/cassandra/SelectMultiRegionResource.json",
+    "cassandra:TagMultiRegionResource": "/json/cassandra/TagMultiRegionResource.json",
+    "cassandra:TagResource": "/json/cassandra/TagResource.json",
+    "cassandra:UnTagMultiRegionResource": "/json/cassandra/UnTagMultiRegionResource.json",
+    "cassandra:UntagResource": "/json/cassandra/UntagResource.json",
+    "cassandra:UpdatePartitioner": "/json/cassandra/UpdatePartitioner.json"
+}

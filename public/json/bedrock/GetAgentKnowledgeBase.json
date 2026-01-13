@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:bedrock:${Region}:${Account}:agent/${AgentId}",
+        "arn:${Partition}:bedrock:${Region}:${Account}:knowledge-base/${KnowledgeBaseId}"
+    ]
+}

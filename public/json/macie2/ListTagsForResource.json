@@ -1,0 +1,10 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:macie2:${Region}:${Account}:allow-list/${ResourceId}",
+        "arn:${Partition}:macie2:${Region}:${Account}:classification-job/${ResourceId}",
+        "arn:${Partition}:macie2:${Region}:${Account}:custom-data-identifier/${ResourceId}",
+        "arn:${Partition}:macie2:${Region}:${Account}:findings-filter/${ResourceId}",
+        "arn:${Partition}:macie2:${Region}:${Account}:member/${ResourceId}"
+    ]
+}

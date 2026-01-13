@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:traffic-mirror-target/${TrafficMirrorTargetId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:network-interface/${NetworkInterfaceId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpc-endpoint/${VpcEndpointId}"
+    ]
+}

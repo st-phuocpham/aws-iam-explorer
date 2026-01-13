@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:signer:${Region}:${Account}:/signing-jobs/${JobId}",
+        "arn:${Partition}:signer:${Region}:${Account}:/signing-profiles/${ProfileName}"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:transfer:${Region}:${Account}:agreement/${ServerId}/${AgreementId}",
+        "arn:${Partition}:transfer:${Region}:${Account}:certificate/${CertificateId}",
+        "arn:${Partition}:transfer:${Region}:${Account}:connector/${ConnectorId}",
+        "arn:${Partition}:transfer:${Region}:${Account}:host-key/${ServerId}/${HostKeyId}",
+        "arn:${Partition}:transfer:${Region}:${Account}:profile/${ProfileId}",
+        "arn:${Partition}:transfer:${Region}:${Account}:server/${ServerId}",
+        "arn:${Partition}:transfer:${Region}:${Account}:user/${ServerId}/${UserName}",
+        "arn:${Partition}:transfer:${Region}:${Account}:workflow/${WorkflowId}"
+    ]
+}

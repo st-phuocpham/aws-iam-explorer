@@ -1,0 +1,21 @@
+{
+    "s3vectors:CreateIndex": "/json/s3vectors/CreateIndex.json",
+    "s3vectors:CreateVectorBucket": "/json/s3vectors/CreateVectorBucket.json",
+    "s3vectors:DeleteIndex": "/json/s3vectors/DeleteIndex.json",
+    "s3vectors:DeleteVectorBucket": "/json/s3vectors/DeleteVectorBucket.json",
+    "s3vectors:DeleteVectorBucketPolicy": "/json/s3vectors/DeleteVectorBucketPolicy.json",
+    "s3vectors:DeleteVectors": "/json/s3vectors/DeleteVectors.json",
+    "s3vectors:GetIndex": "/json/s3vectors/GetIndex.json",
+    "s3vectors:GetVectorBucket": "/json/s3vectors/GetVectorBucket.json",
+    "s3vectors:GetVectorBucketPolicy": "/json/s3vectors/GetVectorBucketPolicy.json",
+    "s3vectors:GetVectors": "/json/s3vectors/GetVectors.json",
+    "s3vectors:ListIndexes": "/json/s3vectors/ListIndexes.json",
+    "s3vectors:ListTagsForResource": "/json/s3vectors/ListTagsForResource.json",
+    "s3vectors:ListVectorBuckets": "/json/s3vectors/ListVectorBuckets.json",
+    "s3vectors:ListVectors": "/json/s3vectors/ListVectors.json",
+    "s3vectors:PutVectorBucketPolicy": "/json/s3vectors/PutVectorBucketPolicy.json",
+    "s3vectors:PutVectors": "/json/s3vectors/PutVectors.json",
+    "s3vectors:QueryVectors": "/json/s3vectors/QueryVectors.json",
+    "s3vectors:TagResource": "/json/s3vectors/TagResource.json",
+    "s3vectors:UntagResource": "/json/s3vectors/UntagResource.json"
+}

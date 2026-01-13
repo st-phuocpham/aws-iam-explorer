@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:organizations::${Account}:handshake/o-${OrganizationId}/${HandshakeType}/h-${HandshakeId}"
+    ]
+}

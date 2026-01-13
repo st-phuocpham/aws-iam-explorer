@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:shield::${Account}:protection/${Id}",
+        "arn:${Partition}:shield::${Account}:protection-group/${Id}"
+    ]
+}

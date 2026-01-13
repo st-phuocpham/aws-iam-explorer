@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:ssm-incidents::${Account}:incident-record/${ResponsePlan}/${IncidentRecord}",
+        "arn:${Partition}:ssm-incidents::${Account}:response-plan/${ResponsePlan}"
+    ]
+}

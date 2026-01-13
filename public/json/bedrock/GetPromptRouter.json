@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:bedrock:${Region}:${Account}:default-prompt-router/${ResourceId}",
+        "arn:${Partition}:bedrock:${Region}:${Account}:prompt-router/${ResourceId}"
+    ]
+}

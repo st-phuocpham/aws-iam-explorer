@@ -1,0 +1,12 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/case/${CaseId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/case-rule/${CaseRuleId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/field/${FieldId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/layout/${LayoutId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/case/${CaseId}/related-item/${RelatedItemId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/template/${TemplateId}"
+    ]
+}

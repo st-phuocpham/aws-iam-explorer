@@ -1,0 +1,11 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:databrew:${Region}:${Account}:dataset/${ResourceId}",
+        "arn:${Partition}:databrew:${Region}:${Account}:job/${ResourceId}",
+        "arn:${Partition}:databrew:${Region}:${Account}:project/${ResourceId}",
+        "arn:${Partition}:databrew:${Region}:${Account}:recipe/${ResourceId}",
+        "arn:${Partition}:databrew:${Region}:${Account}:ruleset/${ResourceId}",
+        "arn:${Partition}:databrew:${Region}:${Account}:schedule/${ResourceId}"
+    ]
+}

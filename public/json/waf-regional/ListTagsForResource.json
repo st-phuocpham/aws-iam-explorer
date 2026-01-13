@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:waf-regional:${Region}:${Account}:ratebasedrule/${Id}",
+        "arn:${Partition}:waf-regional:${Region}:${Account}:rule/${Id}",
+        "arn:${Partition}:waf-regional:${Region}:${Account}:rulegroup/${Id}",
+        "arn:${Partition}:waf-regional:${Region}:${Account}:webacl/${Id}"
+    ]
+}

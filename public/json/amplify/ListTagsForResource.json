@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:amplify:${Region}:${Account}:apps/${AppId}",
+        "arn:${Partition}:amplify:${Region}:${Account}:apps/${AppId}/branches/${BranchName}",
+        "arn:${Partition}:amplify:${Region}:${Account}:apps/${AppId}/domains/${DomainName}",
+        "arn:${Partition}:amplify:${Region}:${Account}:webhooks/${WebhookId}"
+    ]
+}

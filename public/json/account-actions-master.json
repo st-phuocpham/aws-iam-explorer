@@ -1,0 +1,18 @@
+{
+    "account:AcceptPrimaryEmailUpdate": "/json/account/AcceptPrimaryEmailUpdate.json",
+    "account:CloseAccount": "/json/account/CloseAccount.json",
+    "account:DeleteAlternateContact": "/json/account/DeleteAlternateContact.json",
+    "account:DisableRegion": "/json/account/DisableRegion.json",
+    "account:EnableRegion": "/json/account/EnableRegion.json",
+    "account:GetAccountInformation": "/json/account/GetAccountInformation.json",
+    "account:GetAlternateContact": "/json/account/GetAlternateContact.json",
+    "account:GetContactInformation": "/json/account/GetContactInformation.json",
+    "account:GetGovCloudAccountInformation": "/json/account/GetGovCloudAccountInformation.json",
+    "account:GetPrimaryEmail": "/json/account/GetPrimaryEmail.json",
+    "account:GetRegionOptStatus": "/json/account/GetRegionOptStatus.json",
+    "account:ListRegions": "/json/account/ListRegions.json",
+    "account:PutAccountName": "/json/account/PutAccountName.json",
+    "account:PutAlternateContact": "/json/account/PutAlternateContact.json",
+    "account:PutContactInformation": "/json/account/PutContactInformation.json",
+    "account:StartPrimaryEmailUpdate": "/json/account/StartPrimaryEmailUpdate.json"
+}

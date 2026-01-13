@@ -1,0 +1,12 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:securityhub:${Region}:${Account}:aggregatorv2/${AggregatorV2Id}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:automation-rule/${AutomationRuleId}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:automation-rulev2/${AutomationRuleV2Id}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:configuration-policy/${ConfigurationPolicyId}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:connectorv2/${ConnectorV2Id}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:hub/default",
+        "arn:${Partition}:securityhub:${Region}:${Account}:hubv2/${HubV2Id}"
+    ]
+}

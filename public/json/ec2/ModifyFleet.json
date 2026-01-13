@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:fleet/${FleetId}",
+        "arn:${Partition}:ec2:${Region}::image/${ImageId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:launch-template/${LaunchTemplateId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:subnet/${SubnetId}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:imagebuilder:${Region}:${Account}:image/${ImageName}/${ImageVersion}/${ImageBuildVersion}",
+        "arn:${Partition}:imagebuilder:${Region}:${Account}:lifecycle-policy/${LifecyclePolicyName}"
+    ]
+}

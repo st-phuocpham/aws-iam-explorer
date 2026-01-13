@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:codeartifact:${Region}:${Account}:domain/${DomainName}",
+        "arn:${Partition}:codeartifact:${Region}:${Account}:package-group/${DomainName}${EncodedPackageGroupPattern}",
+        "arn:${Partition}:codeartifact:${Region}:${Account}:repository/${DomainName}/${RepositoryName}"
+    ]
+}

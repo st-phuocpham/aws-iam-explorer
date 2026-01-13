@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:directconnect:${Region}:${Account}:dxcon/${ConnectionId}",
+        "arn:${Partition}:directconnect:${Region}:${Account}:dxlag/${LagId}",
+        "arn:${Partition}:directconnect:${Region}:${Account}:dxvif/${VirtualInterfaceId}"
+    ]
+}

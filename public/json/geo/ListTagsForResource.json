@@ -1,0 +1,11 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:geo:${Region}:${Account}:api-key/${KeyName}",
+        "arn:${Partition}:geo:${Region}:${Account}:geofence-collection/${GeofenceCollectionName}",
+        "arn:${Partition}:geo:${Region}:${Account}:map/${MapName}",
+        "arn:${Partition}:geo:${Region}:${Account}:place-index/${IndexName}",
+        "arn:${Partition}:geo:${Region}:${Account}:route-calculator/${CalculatorName}",
+        "arn:${Partition}:geo:${Region}:${Account}:tracker/${TrackerName}"
+    ]
+}

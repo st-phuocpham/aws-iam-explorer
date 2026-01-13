@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:quicksight:${Region}:${Account}:dashboard/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:topic/${ResourceId}"
+    ]
+}

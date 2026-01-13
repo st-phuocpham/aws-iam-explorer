@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:storagegateway:${Region}:${Account}:tape/${TapeBarcode}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:tapepool/${PoolId}"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:ecs:${Region}:${Account}:capacity-provider/${CapacityProviderName}",
+        "arn:${Partition}:ecs:${Region}:${Account}:cluster/${ClusterName}",
+        "arn:${Partition}:ecs:${Region}:${Account}:container-instance/${ClusterName}/${ContainerInstanceId}",
+        "arn:${Partition}:ecs:${Region}:${Account}:service/${ClusterName}/${ServiceName}",
+        "arn:${Partition}:ecs:${Region}:${Account}:task/${ClusterName}/${TaskId}",
+        "arn:${Partition}:ecs:${Region}:${Account}:task-definition/${TaskDefinitionFamilyName}:${TaskDefinitionRevisionNumber}",
+        "arn:${Partition}:ecs:${Region}:${Account}:task-set/${ClusterName}/${ServiceName}/${TaskSetId}"
+    ]
+}

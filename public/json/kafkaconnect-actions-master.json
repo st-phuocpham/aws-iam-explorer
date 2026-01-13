@@ -1,0 +1,20 @@
+{
+    "kafkaconnect:CreateConnector": "/json/kafkaconnect/CreateConnector.json",
+    "kafkaconnect:CreateCustomPlugin": "/json/kafkaconnect/CreateCustomPlugin.json",
+    "kafkaconnect:CreateWorkerConfiguration": "/json/kafkaconnect/CreateWorkerConfiguration.json",
+    "kafkaconnect:DeleteConnector": "/json/kafkaconnect/DeleteConnector.json",
+    "kafkaconnect:DeleteCustomPlugin": "/json/kafkaconnect/DeleteCustomPlugin.json",
+    "kafkaconnect:DeleteWorkerConfiguration": "/json/kafkaconnect/DeleteWorkerConfiguration.json",
+    "kafkaconnect:DescribeConnector": "/json/kafkaconnect/DescribeConnector.json",
+    "kafkaconnect:DescribeConnectorOperation": "/json/kafkaconnect/DescribeConnectorOperation.json",
+    "kafkaconnect:DescribeCustomPlugin": "/json/kafkaconnect/DescribeCustomPlugin.json",
+    "kafkaconnect:DescribeWorkerConfiguration": "/json/kafkaconnect/DescribeWorkerConfiguration.json",
+    "kafkaconnect:ListConnectorOperations": "/json/kafkaconnect/ListConnectorOperations.json",
+    "kafkaconnect:ListConnectors": "/json/kafkaconnect/ListConnectors.json",
+    "kafkaconnect:ListCustomPlugins": "/json/kafkaconnect/ListCustomPlugins.json",
+    "kafkaconnect:ListTagsForResource": "/json/kafkaconnect/ListTagsForResource.json",
+    "kafkaconnect:ListWorkerConfigurations": "/json/kafkaconnect/ListWorkerConfigurations.json",
+    "kafkaconnect:TagResource": "/json/kafkaconnect/TagResource.json",
+    "kafkaconnect:UntagResource": "/json/kafkaconnect/UntagResource.json",
+    "kafkaconnect:UpdateConnector": "/json/kafkaconnect/UpdateConnector.json"
+}

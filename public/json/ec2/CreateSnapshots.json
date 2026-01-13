@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:instance/${InstanceId}",
+        "arn:${Partition}:ec2:${Region}::snapshot/${SnapshotId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:volume/${VolumeId}"
+    ]
+}

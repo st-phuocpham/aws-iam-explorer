@@ -1,0 +1,12 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:storagegateway:${Region}:${Account}:share/${ShareId}/cache-report/${CacheReportId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:fs-association/${FsaId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:gateway/${GatewayId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:share/${ShareId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:tape/${TapeBarcode}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:tapepool/${PoolId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:gateway/${GatewayId}/volume/${VolumeId}"
+    ]
+}

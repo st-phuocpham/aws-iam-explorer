@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/workspace/${WorkspaceId}",
+        "arn:${Partition}:connect:${Region}:aws:view/${ViewId}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/view/${ViewId}"
+    ]
+}

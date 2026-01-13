@@ -1,0 +1,17 @@
+{
+    "serverlessrepo:CreateApplication": "/json/serverlessrepo/CreateApplication.json",
+    "serverlessrepo:CreateApplicationVersion": "/json/serverlessrepo/CreateApplicationVersion.json",
+    "serverlessrepo:CreateCloudFormationChangeSet": "/json/serverlessrepo/CreateCloudFormationChangeSet.json",
+    "serverlessrepo:CreateCloudFormationTemplate": "/json/serverlessrepo/CreateCloudFormationTemplate.json",
+    "serverlessrepo:DeleteApplication": "/json/serverlessrepo/DeleteApplication.json",
+    "serverlessrepo:GetApplication": "/json/serverlessrepo/GetApplication.json",
+    "serverlessrepo:GetApplicationPolicy": "/json/serverlessrepo/GetApplicationPolicy.json",
+    "serverlessrepo:GetCloudFormationTemplate": "/json/serverlessrepo/GetCloudFormationTemplate.json",
+    "serverlessrepo:ListApplicationDependencies": "/json/serverlessrepo/ListApplicationDependencies.json",
+    "serverlessrepo:ListApplicationVersions": "/json/serverlessrepo/ListApplicationVersions.json",
+    "serverlessrepo:ListApplications": "/json/serverlessrepo/ListApplications.json",
+    "serverlessrepo:PutApplicationPolicy": "/json/serverlessrepo/PutApplicationPolicy.json",
+    "serverlessrepo:SearchApplications": "/json/serverlessrepo/SearchApplications.json",
+    "serverlessrepo:UnshareApplication": "/json/serverlessrepo/UnshareApplication.json",
+    "serverlessrepo:UpdateApplication": "/json/serverlessrepo/UpdateApplication.json"
+}

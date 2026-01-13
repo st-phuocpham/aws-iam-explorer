@@ -1,0 +1,6 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:networkmanager::${Account}:core-network/${ResourceId}"
+    ]
+}

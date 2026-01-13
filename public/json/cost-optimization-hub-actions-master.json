@@ -1,0 +1,10 @@
+{
+    "cost-optimization-hub:GetPreferences": "/json/cost-optimization-hub/GetPreferences.json",
+    "cost-optimization-hub:GetRecommendation": "/json/cost-optimization-hub/GetRecommendation.json",
+    "cost-optimization-hub:ListEfficiencyMetrics": "/json/cost-optimization-hub/ListEfficiencyMetrics.json",
+    "cost-optimization-hub:ListEnrollmentStatuses": "/json/cost-optimization-hub/ListEnrollmentStatuses.json",
+    "cost-optimization-hub:ListRecommendationSummaries": "/json/cost-optimization-hub/ListRecommendationSummaries.json",
+    "cost-optimization-hub:ListRecommendations": "/json/cost-optimization-hub/ListRecommendations.json",
+    "cost-optimization-hub:UpdateEnrollmentStatus": "/json/cost-optimization-hub/UpdateEnrollmentStatus.json",
+    "cost-optimization-hub:UpdatePreferences": "/json/cost-optimization-hub/UpdatePreferences.json"
+}

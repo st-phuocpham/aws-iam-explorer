@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:sms-voice:${Region}:${Account}:opt-out-list/${OptOutListName}",
+        "arn:${Partition}:sms-voice:${Region}:${Account}:phone-number/${PhoneNumberId}",
+        "arn:${Partition}:sms-voice:${Region}:${Account}:pool/${PoolId}",
+        "arn:${Partition}:sms-voice:${Region}:${Account}:sender-id/${SenderId}/${IsoCountryCode}"
+    ]
+}

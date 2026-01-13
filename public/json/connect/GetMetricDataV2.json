@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/agent-group/${HierarchyGroupId}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/queue/${QueueId}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/routing-profile/${RoutingProfileId}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/agent/${UserId}"
+    ]
+}

@@ -1,0 +1,79 @@
+name: Production Build & Deploy
+
+on:
+  push:
+    branches: [main, production]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+        cache: 'pnpm'
+        
+    - name: Install pnpm
+      uses: pnpm/action-setup@v2
+      with:
+        version: latest
+        
+    - name: Install dependencies
+      run: pnpm install --frozen-lockfile
+      
+    - name: Type check
+      run: pnpm tsc --noEmit
+      
+    - name: Lint
+      run: pnpm lint
+      
+    - name: Build for production
+      run: pnpm build
+      
+    - name: Analyze bundle size
+      run: |
+        echo "## Bundle Size Report 📦" >> $GITHUB_STEP_SUMMARY
+        echo "| File | Size | Gzipped |" >> $GITHUB_STEP_SUMMARY
+        echo "|------|------|---------|" >> $GITHUB_STEP_SUMMARY
+        
+        for file in dist/assets/js/*.js dist/assets/styles/*.css; do
+          if [ -f "$file" ]; then
+            filename=$(basename "$file")
+            size=$(du -h "$file" | cut -f1)
+            gzipped=$(gzip -c "$file" | wc -c | numfmt --to=iec)
+            echo "| $filename | $size | $gzipped |" >> $GITHUB_STEP_SUMMARY
+          fi
+        done
+        
+    - name: Check bundle size limits
+      run: |
+        # Check if main bundle exceeds 250KB
+        main_size=$(find dist/assets/js -name "index-*.js" -exec stat -f%z {} \;)
+        if [ "$main_size" -gt 256000 ]; then
+          echo "❌ Main bundle too large: ${main_size} bytes"
+          exit 1
+        fi
+        echo "✅ Bundle size check passed: ${main_size} bytes"
+        
+    - name: Upload build artifacts
+      uses: actions/upload-artifact@v4
+      with:
+        name: production-build
+        path: dist/
+        retention-days: 30
+        
+    # Optional: Deploy to S3/CloudFront or other hosting
+    - name: Deploy to production
+      if: github.ref == 'refs/heads/main'
+      run: |
+        echo "🚀 Ready for deployment!"
+        # Add your deployment commands here
+        # aws s3 sync dist/ s3://your-bucket --delete
+        # aws cloudfront create-invalidation --distribution-id YOUR_ID --paths "/*"

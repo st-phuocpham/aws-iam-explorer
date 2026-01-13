@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:ram:${Region}:${Account}:resource-share-invitation/${ResourcePath}"
+    ]
+}

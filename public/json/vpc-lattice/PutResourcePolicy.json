@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:vpc-lattice:${Region}:${Account}:resourceconfiguration/${ResourceConfigurationId}",
+        "arn:${Partition}:vpc-lattice:${Region}:${Account}:service/${ServiceId}",
+        "arn:${Partition}:vpc-lattice:${Region}:${Account}:servicenetwork/${ServiceNetworkId}"
+    ]
+}

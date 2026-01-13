@@ -1,0 +1,10 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:mobiletargeting:${Region}:${Account}:apps/${AppId}",
+        "arn:${Partition}:mobiletargeting:${Region}:${Account}:apps/${AppId}/campaigns/${CampaignId}",
+        "arn:${Partition}:mobiletargeting:${Region}:${Account}:apps/${AppId}/journeys/${JourneyId}",
+        "arn:${Partition}:mobiletargeting:${Region}:${Account}:apps/${AppId}/segments/${SegmentId}",
+        "arn:${Partition}:mobiletargeting:${Region}:${Account}:templates/${TemplateName}/${TemplateType}"
+    ]
+}

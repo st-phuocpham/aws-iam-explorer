@@ -1,0 +1,19 @@
+{
+    "codeguru-reviewer:AssociateRepository": "/json/codeguru-reviewer/AssociateRepository.json",
+    "codeguru-reviewer:CreateCodeReview": "/json/codeguru-reviewer/CreateCodeReview.json",
+    "codeguru-reviewer:CreateConnectionToken": "/json/codeguru-reviewer/CreateConnectionToken.json",
+    "codeguru-reviewer:DescribeCodeReview": "/json/codeguru-reviewer/DescribeCodeReview.json",
+    "codeguru-reviewer:DescribeRecommendationFeedback": "/json/codeguru-reviewer/DescribeRecommendationFeedback.json",
+    "codeguru-reviewer:DescribeRepositoryAssociation": "/json/codeguru-reviewer/DescribeRepositoryAssociation.json",
+    "codeguru-reviewer:DisassociateRepository": "/json/codeguru-reviewer/DisassociateRepository.json",
+    "codeguru-reviewer:GetMetricsData": "/json/codeguru-reviewer/GetMetricsData.json",
+    "codeguru-reviewer:ListCodeReviews": "/json/codeguru-reviewer/ListCodeReviews.json",
+    "codeguru-reviewer:ListRecommendationFeedback": "/json/codeguru-reviewer/ListRecommendationFeedback.json",
+    "codeguru-reviewer:ListRecommendations": "/json/codeguru-reviewer/ListRecommendations.json",
+    "codeguru-reviewer:ListRepositoryAssociations": "/json/codeguru-reviewer/ListRepositoryAssociations.json",
+    "codeguru-reviewer:ListTagsForResource": "/json/codeguru-reviewer/ListTagsForResource.json",
+    "codeguru-reviewer:ListThirdPartyRepositories": "/json/codeguru-reviewer/ListThirdPartyRepositories.json",
+    "codeguru-reviewer:PutRecommendationFeedback": "/json/codeguru-reviewer/PutRecommendationFeedback.json",
+    "codeguru-reviewer:TagResource": "/json/codeguru-reviewer/TagResource.json",
+    "codeguru-reviewer:UnTagResource": "/json/codeguru-reviewer/UnTagResource.json"
+}

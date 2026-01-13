@@ -1,0 +1,19 @@
+{
+    "internetmonitor:CreateMonitor": "/json/internetmonitor/CreateMonitor.json",
+    "internetmonitor:DeleteMonitor": "/json/internetmonitor/DeleteMonitor.json",
+    "internetmonitor:GetHealthEvent": "/json/internetmonitor/GetHealthEvent.json",
+    "internetmonitor:GetInternetEvent": "/json/internetmonitor/GetInternetEvent.json",
+    "internetmonitor:GetMonitor": "/json/internetmonitor/GetMonitor.json",
+    "internetmonitor:GetQueryResults": "/json/internetmonitor/GetQueryResults.json",
+    "internetmonitor:GetQueryStatus": "/json/internetmonitor/GetQueryStatus.json",
+    "internetmonitor:Link": "/json/internetmonitor/Link.json",
+    "internetmonitor:ListHealthEvents": "/json/internetmonitor/ListHealthEvents.json",
+    "internetmonitor:ListInternetEvents": "/json/internetmonitor/ListInternetEvents.json",
+    "internetmonitor:ListMonitors": "/json/internetmonitor/ListMonitors.json",
+    "internetmonitor:ListTagsForResource": "/json/internetmonitor/ListTagsForResource.json",
+    "internetmonitor:StartQuery": "/json/internetmonitor/StartQuery.json",
+    "internetmonitor:StopQuery": "/json/internetmonitor/StopQuery.json",
+    "internetmonitor:TagResource": "/json/internetmonitor/TagResource.json",
+    "internetmonitor:UntagResource": "/json/internetmonitor/UntagResource.json",
+    "internetmonitor:UpdateMonitor": "/json/internetmonitor/UpdateMonitor.json"
+}

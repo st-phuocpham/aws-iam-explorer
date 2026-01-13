@@ -1,0 +1,22 @@
+{
+    "sqs:AddPermission": "/json/sqs/AddPermission.json",
+    "sqs:CancelMessageMoveTask": "/json/sqs/CancelMessageMoveTask.json",
+    "sqs:ChangeMessageVisibility": "/json/sqs/ChangeMessageVisibility.json",
+    "sqs:CreateQueue": "/json/sqs/CreateQueue.json",
+    "sqs:DeleteMessage": "/json/sqs/DeleteMessage.json",
+    "sqs:DeleteQueue": "/json/sqs/DeleteQueue.json",
+    "sqs:GetQueueAttributes": "/json/sqs/GetQueueAttributes.json",
+    "sqs:GetQueueUrl": "/json/sqs/GetQueueUrl.json",
+    "sqs:ListDeadLetterSourceQueues": "/json/sqs/ListDeadLetterSourceQueues.json",
+    "sqs:ListMessageMoveTasks": "/json/sqs/ListMessageMoveTasks.json",
+    "sqs:ListQueueTags": "/json/sqs/ListQueueTags.json",
+    "sqs:ListQueues": "/json/sqs/ListQueues.json",
+    "sqs:PurgeQueue": "/json/sqs/PurgeQueue.json",
+    "sqs:ReceiveMessage": "/json/sqs/ReceiveMessage.json",
+    "sqs:RemovePermission": "/json/sqs/RemovePermission.json",
+    "sqs:SendMessage": "/json/sqs/SendMessage.json",
+    "sqs:SetQueueAttributes": "/json/sqs/SetQueueAttributes.json",
+    "sqs:StartMessageMoveTask": "/json/sqs/StartMessageMoveTask.json",
+    "sqs:TagQueue": "/json/sqs/TagQueue.json",
+    "sqs:UntagQueue": "/json/sqs/UntagQueue.json"
+}

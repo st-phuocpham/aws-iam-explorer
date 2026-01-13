@@ -1,0 +1,12 @@
+{
+    "pipes:CreatePipe": "/json/pipes/CreatePipe.json",
+    "pipes:DeletePipe": "/json/pipes/DeletePipe.json",
+    "pipes:DescribePipe": "/json/pipes/DescribePipe.json",
+    "pipes:ListPipes": "/json/pipes/ListPipes.json",
+    "pipes:ListTagsForResource": "/json/pipes/ListTagsForResource.json",
+    "pipes:StartPipe": "/json/pipes/StartPipe.json",
+    "pipes:StopPipe": "/json/pipes/StopPipe.json",
+    "pipes:TagResource": "/json/pipes/TagResource.json",
+    "pipes:UntagResource": "/json/pipes/UntagResource.json",
+    "pipes:UpdatePipe": "/json/pipes/UpdatePipe.json"
+}

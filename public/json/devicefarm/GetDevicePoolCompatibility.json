@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:devicefarm:${Region}:${Account}:devicepool:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:upload:${ResourceId}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:ses:${Region}:${Account}:mailmanager-ingress-point/${IngressPointId}",
+        "arn:${Partition}:ses:${Region}:${Account}:mailmanager-rule-set/${RuleSetId}"
+    ]
+}

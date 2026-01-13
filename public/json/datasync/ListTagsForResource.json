@@ -1,0 +1,11 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:datasync:${Region}:${AccountId}:agent/${AgentId}",
+        "arn:${Partition}:datasync:${Region}:${AccountId}:system/${StorageSystemId}/job/${DiscoveryJobId}",
+        "arn:${Partition}:datasync:${Region}:${AccountId}:location/${LocationId}",
+        "arn:${Partition}:datasync:${Region}:${AccountId}:system/${StorageSystemId}",
+        "arn:${Partition}:datasync:${Region}:${AccountId}:task/${TaskId}",
+        "arn:${Partition}:datasync:${Region}:${AccountId}:task/${TaskId}/execution/${ExecutionId}"
+    ]
+}

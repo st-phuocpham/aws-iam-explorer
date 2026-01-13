@@ -1,0 +1,21 @@
+{
+    "timestream-influxdb:CreateDbCluster": "/json/timestream-influxdb/CreateDbCluster.json",
+    "timestream-influxdb:CreateDbInstance": "/json/timestream-influxdb/CreateDbInstance.json",
+    "timestream-influxdb:CreateDbParameterGroup": "/json/timestream-influxdb/CreateDbParameterGroup.json",
+    "timestream-influxdb:DeleteDbCluster": "/json/timestream-influxdb/DeleteDbCluster.json",
+    "timestream-influxdb:DeleteDbInstance": "/json/timestream-influxdb/DeleteDbInstance.json",
+    "timestream-influxdb:GetDbCluster": "/json/timestream-influxdb/GetDbCluster.json",
+    "timestream-influxdb:GetDbInstance": "/json/timestream-influxdb/GetDbInstance.json",
+    "timestream-influxdb:GetDbParameterGroup": "/json/timestream-influxdb/GetDbParameterGroup.json",
+    "timestream-influxdb:ListDbClusters": "/json/timestream-influxdb/ListDbClusters.json",
+    "timestream-influxdb:ListDbInstances": "/json/timestream-influxdb/ListDbInstances.json",
+    "timestream-influxdb:ListDbInstancesForCluster": "/json/timestream-influxdb/ListDbInstancesForCluster.json",
+    "timestream-influxdb:ListDbParameterGroups": "/json/timestream-influxdb/ListDbParameterGroups.json",
+    "timestream-influxdb:ListTagsForResource": "/json/timestream-influxdb/ListTagsForResource.json",
+    "timestream-influxdb:RebootDbCluster": "/json/timestream-influxdb/RebootDbCluster.json",
+    "timestream-influxdb:RebootDbInstance": "/json/timestream-influxdb/RebootDbInstance.json",
+    "timestream-influxdb:TagResource": "/json/timestream-influxdb/TagResource.json",
+    "timestream-influxdb:UntagResource": "/json/timestream-influxdb/UntagResource.json",
+    "timestream-influxdb:UpdateDbCluster": "/json/timestream-influxdb/UpdateDbCluster.json",
+    "timestream-influxdb:UpdateDbInstance": "/json/timestream-influxdb/UpdateDbInstance.json"
+}

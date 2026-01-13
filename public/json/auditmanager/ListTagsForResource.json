@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:auditmanager:${Region}:${Account}:assessment/${AssessmentId}",
+        "arn:${Partition}:auditmanager:${Region}:${Account}:control/${ControlId}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:mq:${Region}:${Account}:configuration:${ConfigurationId}"
+    ]
+}

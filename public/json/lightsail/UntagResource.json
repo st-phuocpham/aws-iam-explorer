@@ -1,0 +1,19 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:lightsail:${Region}:${Account}:Bucket/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:Certificate/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:ContainerService/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:Disk/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:DiskSnapshot/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:Distribution/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:Domain/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:Instance/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:InstanceSnapshot/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:KeyPair/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:LoadBalancer/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:RelationalDatabase/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:RelationalDatabaseSnapshot/${Id}",
+        "arn:${Partition}:lightsail:${Region}:${Account}:StaticIp/${Id}"
+    ]
+}

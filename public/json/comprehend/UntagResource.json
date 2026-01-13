@@ -1,0 +1,20 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:comprehend:${Region}:${Account}:document-classification-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:document-classifier/${DocumentClassifierName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:document-classifier-endpoint/${DocumentClassifierEndpointName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:dominant-language-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:entities-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:entity-recognizer/${EntityRecognizerName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:entity-recognizer-endpoint/${EntityRecognizerEndpointName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:events-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:flywheel/${FlywheelName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:flywheel/${FlywheelName}/dataset/${DatasetName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:key-phrases-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:pii-entities-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:sentiment-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:targeted-sentiment-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:topics-detection-job/${JobId}"
+    ]
+}

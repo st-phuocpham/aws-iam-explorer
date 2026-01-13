@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:drs:${Region}:${Account}:recovery-instance/${RecoveryInstanceID}",
+        "arn:${Partition}:drs:${Region}:${Account}:source-server/${SourceServerID}"
+    ]
+}

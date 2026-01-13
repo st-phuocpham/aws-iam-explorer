@@ -1,0 +1,18 @@
+{
+    "acm:AddTagsToCertificate": "/json/acm/AddTagsToCertificate.json",
+    "acm:DeleteCertificate": "/json/acm/DeleteCertificate.json",
+    "acm:DescribeCertificate": "/json/acm/DescribeCertificate.json",
+    "acm:ExportCertificate": "/json/acm/ExportCertificate.json",
+    "acm:GetAccountConfiguration": "/json/acm/GetAccountConfiguration.json",
+    "acm:GetCertificate": "/json/acm/GetCertificate.json",
+    "acm:ImportCertificate": "/json/acm/ImportCertificate.json",
+    "acm:ListCertificates": "/json/acm/ListCertificates.json",
+    "acm:ListTagsForCertificate": "/json/acm/ListTagsForCertificate.json",
+    "acm:PutAccountConfiguration": "/json/acm/PutAccountConfiguration.json",
+    "acm:RemoveTagsFromCertificate": "/json/acm/RemoveTagsFromCertificate.json",
+    "acm:RenewCertificate": "/json/acm/RenewCertificate.json",
+    "acm:RequestCertificate": "/json/acm/RequestCertificate.json",
+    "acm:ResendValidationEmail": "/json/acm/ResendValidationEmail.json",
+    "acm:RevokeCertificate": "/json/acm/RevokeCertificate.json",
+    "acm:UpdateCertificateOptions": "/json/acm/UpdateCertificateOptions.json"
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:ecr-public::${Account}:repository/${RepositoryName}"
+    ]
+}

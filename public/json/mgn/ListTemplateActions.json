@@ -1,0 +1,6 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:mgn:${Region}:${Account}:launch-configuration-template/${LaunchConfigurationTemplateID}"
+    ]
+}

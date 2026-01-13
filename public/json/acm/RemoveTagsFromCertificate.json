@@ -1,0 +1,6 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:acm:${Region}:${Account}:certificate/${CertificateId}"
+    ]
+}

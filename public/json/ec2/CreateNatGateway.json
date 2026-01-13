@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:natgateway/${NatGatewayId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:elastic-ip/${AllocationId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:subnet/${SubnetId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpc/${VpcId}"
+    ]
+}

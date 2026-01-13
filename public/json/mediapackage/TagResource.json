@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:mediapackage:${Region}:${Account}:channels/${ChannelIdentifier}",
+        "arn:${Partition}:mediapackage:${Region}:${Account}:harvest_jobs/${HarvestJobIdentifier}",
+        "arn:${Partition}:mediapackage:${Region}:${Account}:origin_endpoints/${OriginEndpointIdentifier}"
+    ]
+}

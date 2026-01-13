@@ -1,0 +1,21 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:quicksight:${Region}:${Account}:action-connector/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:analysis/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:brand/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:customization/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:custompermissions/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:dashboard/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:dataset/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:datasource/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:email-customization-template/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:flow/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:folder/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:dataset/${DatasetId}/ingestion/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:template/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:theme/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:topic/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:vpcConnection/${ResourceId}"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:sso::${AccountId}:application/${InstanceId}/${ApplicationId}",
+        "arn:${Partition}:sso:::instance/${InstanceId}",
+        "arn:${Partition}:sso:::permissionSet/${InstanceId}/${PermissionSetId}",
+        "arn:${Partition}:sso::${AccountId}:trustedTokenIssuer/${InstanceId}/${TrustedTokenIssuerId}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:lambda:${Region}:${Account}:function:${FunctionName}:${Version}/durable-execution/${ExecutionName}/${ExecutionId}"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "emr-serverless:AccessInteractiveEndpoints": "/json/emr-serverless/AccessInteractiveEndpoints.json",
+    "emr-serverless:AccessLivyEndpoints": "/json/emr-serverless/AccessLivyEndpoints.json",
+    "emr-serverless:AccessSystemProfileLogs": "/json/emr-serverless/AccessSystemProfileLogs.json",
+    "emr-serverless:CancelJobRun": "/json/emr-serverless/CancelJobRun.json",
+    "emr-serverless:CreateApplication": "/json/emr-serverless/CreateApplication.json",
+    "emr-serverless:DeleteApplication": "/json/emr-serverless/DeleteApplication.json",
+    "emr-serverless:GetApplication": "/json/emr-serverless/GetApplication.json",
+    "emr-serverless:GetDashboardForJobRun": "/json/emr-serverless/GetDashboardForJobRun.json",
+    "emr-serverless:GetJobRun": "/json/emr-serverless/GetJobRun.json",
+    "emr-serverless:ListApplications": "/json/emr-serverless/ListApplications.json",
+    "emr-serverless:ListJobRunAttempts": "/json/emr-serverless/ListJobRunAttempts.json",
+    "emr-serverless:ListJobRuns": "/json/emr-serverless/ListJobRuns.json",
+    "emr-serverless:ListTagsForResource": "/json/emr-serverless/ListTagsForResource.json",
+    "emr-serverless:StartApplication": "/json/emr-serverless/StartApplication.json",
+    "emr-serverless:StartJobRun": "/json/emr-serverless/StartJobRun.json",
+    "emr-serverless:StopApplication": "/json/emr-serverless/StopApplication.json",
+    "emr-serverless:TagResource": "/json/emr-serverless/TagResource.json",
+    "emr-serverless:UntagResource": "/json/emr-serverless/UntagResource.json",
+    "emr-serverless:UpdateApplication": "/json/emr-serverless/UpdateApplication.json"
+}

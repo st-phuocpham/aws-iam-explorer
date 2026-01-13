@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:m2:${Region}:${Account}:app/${ApplicationId}",
+        "arn:${Partition}:m2:${Region}:${Account}:env/${EnvironmentId}"
+    ]
+}

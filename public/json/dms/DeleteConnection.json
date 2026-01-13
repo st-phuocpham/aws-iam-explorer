@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:dms:${Region}:${Account}:endpoint:*",
+        "arn:${Partition}:dms:${Region}:${Account}:rep:*"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:networkmanager::${Account}:attachment/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:connect-peer/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:connection/${GlobalNetworkId}/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:core-network/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:device/${GlobalNetworkId}/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:global-network/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:link/${GlobalNetworkId}/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:peering/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:site/${GlobalNetworkId}/${ResourceId}"
+    ]
+}

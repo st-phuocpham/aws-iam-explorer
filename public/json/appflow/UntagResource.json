@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:appflow:${Region}:${Account}:connector/${ConnectorLabel}",
+        "arn:${Partition}:appflow:${Region}:${Account}:flow/${FlowName}"
+    ]
+}

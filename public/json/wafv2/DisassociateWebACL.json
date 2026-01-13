@@ -1,0 +1,12 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:amplify:${Region}:${Account}:apps/${AppId}",
+        "arn:${Partition}:apigateway:${Region}::/restapis/${ApiId}/stages/${StageName}",
+        "arn:${Partition}:apprunner:${Region}:${Account}:service/${ServiceName}/${ServiceId}",
+        "arn:${Partition}:appsync:${Region}:${Account}:apis/${GraphQLAPIId}",
+        "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:loadbalancer/app/${LoadBalancerName}/${LoadBalancerId}",
+        "arn:${Partition}:cognito-idp:${Region}:${Account}:userpool/${UserPoolId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:verified-access-instance/${VerifiedAccessInstanceId}"
+    ]
+}

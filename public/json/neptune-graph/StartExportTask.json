@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:neptune-graph:${Region}:${Account}:export-task/${ResourceId}",
+        "arn:${Partition}:neptune-graph:${Region}:${Account}:graph/${ResourceId}"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "oam:CreateLink": "/json/oam/CreateLink.json",
+    "oam:CreateSink": "/json/oam/CreateSink.json",
+    "oam:DeleteLink": "/json/oam/DeleteLink.json",
+    "oam:DeleteSink": "/json/oam/DeleteSink.json",
+    "oam:GetLink": "/json/oam/GetLink.json",
+    "oam:GetSink": "/json/oam/GetSink.json",
+    "oam:GetSinkPolicy": "/json/oam/GetSinkPolicy.json",
+    "oam:ListAttachedLinks": "/json/oam/ListAttachedLinks.json",
+    "oam:ListLinks": "/json/oam/ListLinks.json",
+    "oam:ListSinks": "/json/oam/ListSinks.json",
+    "oam:ListTagsForResource": "/json/oam/ListTagsForResource.json",
+    "oam:PutSinkPolicy": "/json/oam/PutSinkPolicy.json",
+    "oam:TagResource": "/json/oam/TagResource.json",
+    "oam:UntagResource": "/json/oam/UntagResource.json",
+    "oam:UpdateLink": "/json/oam/UpdateLink.json"
+}

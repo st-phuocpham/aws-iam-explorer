@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:iam::${Account}:role/${RoleNameWithPath}",
+        "arn:${Partition}:iam::${Account}:user/${UserNameWithPath}"
+    ]
+}

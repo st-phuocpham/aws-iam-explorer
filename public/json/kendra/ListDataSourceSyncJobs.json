@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:kendra:${Region}:${Account}:index/${IndexId}/data-source/${DataSourceId}",
+        "arn:${Partition}:kendra:${Region}:${Account}:index/${IndexId}"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:apigateway:${Region}::/domainnames/${DomainName}/apimappings",
+        "arn:${Partition}:apigateway:${Region}::/apis",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/authorizers",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/deployments",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/integrations/${IntegrationId}/integrationresponses",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/integrations",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/models",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/routes/${RouteId}/routeresponses",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/routes",
+        "arn:${Partition}:apigateway:${Region}::/apis/${ApiId}/stages",
+        "arn:${Partition}:apigateway:${Region}::/vpclinks"
+    ]
+}

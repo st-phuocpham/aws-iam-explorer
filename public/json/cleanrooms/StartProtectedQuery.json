@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}/analysistemplate/${AnalysisTemplateId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}/configuredtableassociation/${ConfiguredTableAssociationId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}/idmappingtable/${IdMappingTableId}"
+    ]
+}

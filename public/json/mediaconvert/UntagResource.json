@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:jobs/${JobId}",
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:jobTemplates/${JobTemplateName}",
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:presets/${PresetName}",
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:queues/${QueueName}"
+    ]
+}

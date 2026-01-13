@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:appstream:${Region}:${Account}:fleet/${FleetName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:stack/${StackName}"
+    ]
+}

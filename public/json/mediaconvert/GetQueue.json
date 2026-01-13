@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:queues/${QueueName}"
+    ]
+}

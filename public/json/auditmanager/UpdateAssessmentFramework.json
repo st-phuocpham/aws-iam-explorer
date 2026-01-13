@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:auditmanager:${Region}:${Account}:assessmentFramework/${AssessmentFrameworkId}",
+        "arn:${Partition}:auditmanager:${Region}:${Account}:control/${ControlId}"
+    ]
+}

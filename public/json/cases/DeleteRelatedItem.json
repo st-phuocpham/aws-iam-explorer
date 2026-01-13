@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/case/${CaseId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}",
+        "arn:${Partition}:cases:${Region}:${Account}:domain/${DomainId}/case/${CaseId}/related-item/${RelatedItemId}"
+    ]
+}

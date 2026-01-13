@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:vpc-lattice:${Region}:${Account}:accesslogsubscription/${AccessLogSubscriptionId}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:appmesh:${Region}:${Account}:mesh/${MeshName}/virtualGateway/${VirtualGatewayName}/gatewayRoute/${GatewayRouteName}"
+    ]
+}

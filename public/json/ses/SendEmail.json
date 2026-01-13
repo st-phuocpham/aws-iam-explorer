@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ses:${Region}:${Account}:identity/${IdentityName}",
+        "arn:${Partition}:ses:${Region}:${Account}:configuration-set/${ConfigurationSetName}",
+        "arn:${Partition}:ses:${Region}:${Account}:template/${TemplateName}"
+    ]
+}

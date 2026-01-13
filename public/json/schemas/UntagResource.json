@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:schemas:${Region}:${Account}:discoverer/${DiscovererId}",
+        "arn:${Partition}:schemas:${Region}:${Account}:registry/${RegistryName}",
+        "arn:${Partition}:schemas:${Region}:${Account}:schema/${RegistryName}/${SchemaName}"
+    ]
+}

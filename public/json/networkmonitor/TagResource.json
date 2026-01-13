@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:networkmonitor:${Region}:${Account}:monitor/${MonitorName}",
+        "arn:${Partition}:networkmonitor:${Region}:${Account}:probe/${ProbeId}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:cloudfront::${Account}:distribution/${DistributionId}",
+        "arn:${Partition}:cloudfront::${Account}:distribution-tenant/${Id}"
+    ]
+}

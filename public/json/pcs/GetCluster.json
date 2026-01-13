@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:pcs:${Region}:${Account}:cluster/${ClusterIdentifier}"
+    ]
+}

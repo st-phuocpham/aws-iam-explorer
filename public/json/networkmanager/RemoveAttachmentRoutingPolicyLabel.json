@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:networkmanager::${Account}:attachment/${ResourceId}",
+        "arn:${Partition}:networkmanager::${Account}:core-network/${ResourceId}"
+    ]
+}

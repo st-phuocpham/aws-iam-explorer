@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:iam::${Account}:mfa/${MfaTokenIdWithPath}",
+        "arn:${Partition}:iam::${Account}:sms-mfa/${MfaTokenIdWithPath}"
+    ]
+}

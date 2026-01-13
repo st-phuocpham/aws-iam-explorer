@@ -1,0 +1,20 @@
+{
+    "cloudhsm:CopyBackupToRegion": "/json/cloudhsm/CopyBackupToRegion.json",
+    "cloudhsm:CreateCluster": "/json/cloudhsm/CreateCluster.json",
+    "cloudhsm:CreateHsm": "/json/cloudhsm/CreateHsm.json",
+    "cloudhsm:DeleteBackup": "/json/cloudhsm/DeleteBackup.json",
+    "cloudhsm:DeleteCluster": "/json/cloudhsm/DeleteCluster.json",
+    "cloudhsm:DeleteHsm": "/json/cloudhsm/DeleteHsm.json",
+    "cloudhsm:DeleteResourcePolicy": "/json/cloudhsm/DeleteResourcePolicy.json",
+    "cloudhsm:DescribeBackups": "/json/cloudhsm/DescribeBackups.json",
+    "cloudhsm:DescribeClusters": "/json/cloudhsm/DescribeClusters.json",
+    "cloudhsm:GetResourcePolicy": "/json/cloudhsm/GetResourcePolicy.json",
+    "cloudhsm:InitializeCluster": "/json/cloudhsm/InitializeCluster.json",
+    "cloudhsm:ListTags": "/json/cloudhsm/ListTags.json",
+    "cloudhsm:ModifyBackupAttributes": "/json/cloudhsm/ModifyBackupAttributes.json",
+    "cloudhsm:ModifyCluster": "/json/cloudhsm/ModifyCluster.json",
+    "cloudhsm:PutResourcePolicy": "/json/cloudhsm/PutResourcePolicy.json",
+    "cloudhsm:RestoreBackup": "/json/cloudhsm/RestoreBackup.json",
+    "cloudhsm:TagResource": "/json/cloudhsm/TagResource.json",
+    "cloudhsm:UntagResource": "/json/cloudhsm/UntagResource.json"
+}

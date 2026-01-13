@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="AWS IAM Action Explorer - A comprehensive tool for exploring AWS IAM actions and permissions with resource ARN visualization and variable substitution." />
+    <meta name="keywords" content="AWS, IAM, permissions, actions, resource, ARN, explorer, security" />
+    <meta name="author" content="AWS IAM Action Explorer" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="AWS IAM Action Explorer" />
+    <meta property="og:description" content="Explore AWS IAM actions and permissions with interactive resource ARN visualization" />
+    <meta property="og:type" content="website" />
+    
+    <!-- Performance Optimizations -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="preconnect" href="//fonts.gstatic.com" crossorigin />
+    
+    <!-- Critical CSS will be inlined by Vite -->
+    <style>
+      /* Prevent FOUC */
+      #root { opacity: 0; }
+      #root.loaded { opacity: 1; transition: opacity 0.3s ease-in-out; }
+    </style>
+    
+    <title>AWS IAM Action Explorer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- Loading indicator -->
+    <script>
+      // Show root element once React has mounted
+      document.addEventListener('DOMContentLoaded', () => {
+        const root = document.getElementById('root');
+        if (root) {
+          setTimeout(() => root.classList.add('loaded'), 100);
+        }
+      });
+    </script>
+    
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

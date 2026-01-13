@@ -1,0 +1,8 @@
+{
+    "autoscaling-plans:CreateScalingPlan": "/json/autoscaling-plans/CreateScalingPlan.json",
+    "autoscaling-plans:DeleteScalingPlan": "/json/autoscaling-plans/DeleteScalingPlan.json",
+    "autoscaling-plans:DescribeScalingPlanResources": "/json/autoscaling-plans/DescribeScalingPlanResources.json",
+    "autoscaling-plans:DescribeScalingPlans": "/json/autoscaling-plans/DescribeScalingPlans.json",
+    "autoscaling-plans:GetScalingPlanResourceForecastData": "/json/autoscaling-plans/GetScalingPlanResourceForecastData.json",
+    "autoscaling-plans:UpdateScalingPlan": "/json/autoscaling-plans/UpdateScalingPlan.json"
+}

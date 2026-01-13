@@ -1,0 +1,15 @@
+{
+    "evs:AssociateEipToVlan": "/json/evs/AssociateEipToVlan.json",
+    "evs:CreateEnvironment": "/json/evs/CreateEnvironment.json",
+    "evs:CreateEnvironmentHost": "/json/evs/CreateEnvironmentHost.json",
+    "evs:DeleteEnvironment": "/json/evs/DeleteEnvironment.json",
+    "evs:DeleteEnvironmentHost": "/json/evs/DeleteEnvironmentHost.json",
+    "evs:DisassociateEipFromVlan": "/json/evs/DisassociateEipFromVlan.json",
+    "evs:GetEnvironment": "/json/evs/GetEnvironment.json",
+    "evs:ListEnvironmentHosts": "/json/evs/ListEnvironmentHosts.json",
+    "evs:ListEnvironmentVlans": "/json/evs/ListEnvironmentVlans.json",
+    "evs:ListEnvironments": "/json/evs/ListEnvironments.json",
+    "evs:ListTagsForResource": "/json/evs/ListTagsForResource.json",
+    "evs:TagResource": "/json/evs/TagResource.json",
+    "evs:UntagResource": "/json/evs/UntagResource.json"
+}

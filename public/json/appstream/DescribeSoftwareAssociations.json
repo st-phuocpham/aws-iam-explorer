@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:appstream:${Region}:${Account}:image/${ImageName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:image-builder/${ImageBuilderName}"
+    ]
+}

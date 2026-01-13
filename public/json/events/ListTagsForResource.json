@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:events:${Region}:${Account}:event-bus/${EventBusName}",
+        "arn:${Partition}:events:${Region}:${Account}:rule/${EventBusName}/${RuleName}",
+        "arn:${Partition}:events:${Region}:${Account}:rule/${RuleName}"
+    ]
+}

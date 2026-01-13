@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:organizations::${Account}:account/o-${OrganizationId}/${AccountId}",
+        "arn:${Partition}:organizations::${Account}:ou/o-${OrganizationId}/ou-${OrganizationalUnitId}",
+        "arn:${Partition}:organizations::${Account}:root/o-${OrganizationId}/r-${RootId}"
+    ]
+}

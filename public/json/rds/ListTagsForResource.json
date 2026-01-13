@@ -1,0 +1,28 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:rds:${Region}:${Account}:auto-backup:${DbInstanceAutomatedBackupId}",
+        "arn:${Partition}:rds:${Region}:${Account}:cev:${Engine}/${EngineVersion}/${CustomDbEngineVersionId}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster:${DbClusterInstanceName}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-auto-backup:${DbClusterAutomatedBackupId}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-endpoint:${DbClusterEndpoint}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-pg:${ClusterParameterGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-snapshot:${ClusterSnapshotName}",
+        "arn:${Partition}:rds:${Region}:${Account}:db:${DbInstanceName}",
+        "arn:${Partition}:rds:${Region}:${Account}:es:${SubscriptionName}",
+        "arn:${Partition}:rds::${Account}:global-cluster:${GlobalCluster}",
+        "arn:${Partition}:rds:${Region}:${Account}:integration:${IntegrationIdentifier}",
+        "arn:${Partition}:rds:${Region}:${Account}:og:${OptionGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:pg:${ParameterGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:db-proxy:${DbProxyId}",
+        "arn:${Partition}:rds:${Region}:${Account}:db-proxy-endpoint:${DbProxyEndpointId}",
+        "arn:${Partition}:rds:${Region}:${Account}:ri:${ReservedDbInstanceName}",
+        "arn:${Partition}:rds:${Region}:${Account}:secgrp:${SecurityGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:shard-group:${DbShardGroupResourceId}",
+        "arn:${Partition}:rds:${Region}:${Account}:snapshot:${SnapshotName}",
+        "arn:${Partition}:rds:${Region}:${Account}:snapshot-tenant-database:${SnapshotName}:${TenantResourceId}",
+        "arn:${Partition}:rds:${Region}:${Account}:subgrp:${SubnetGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:target-group:${TargetGroupId}",
+        "arn:${Partition}:rds:${Region}:${Account}:tenant-database:${TenantResourceId}"
+    ]
+}

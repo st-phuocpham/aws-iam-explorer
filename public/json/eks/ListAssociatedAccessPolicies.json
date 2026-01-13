@@ -1,0 +1,6 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:eks:${Region}:${Account}:access-entry/${ClusterName}/${IamIdentityType}/${IamIdentityAccountID}/${IamIdentityName}/${UUID}"
+    ]
+}

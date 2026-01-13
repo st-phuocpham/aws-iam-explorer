@@ -1,0 +1,8 @@
+{
+    "cloudfront-keyvaluestore:DeleteKey": "/json/cloudfront-keyvaluestore/DeleteKey.json",
+    "cloudfront-keyvaluestore:DescribeKeyValueStore": "/json/cloudfront-keyvaluestore/DescribeKeyValueStore.json",
+    "cloudfront-keyvaluestore:GetKey": "/json/cloudfront-keyvaluestore/GetKey.json",
+    "cloudfront-keyvaluestore:ListKeys": "/json/cloudfront-keyvaluestore/ListKeys.json",
+    "cloudfront-keyvaluestore:PutKey": "/json/cloudfront-keyvaluestore/PutKey.json",
+    "cloudfront-keyvaluestore:UpdateKeys": "/json/cloudfront-keyvaluestore/UpdateKeys.json"
+}

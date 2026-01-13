@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:resiliencehub:${Region}:${Account}:app-assessment/${AppAssessmentId}",
+        "arn:${Partition}:resiliencehub:${Region}:${Account}:app/${AppId}",
+        "arn:${Partition}:resiliencehub:${Region}:${Account}:recommendation-template/${RecommendationTemplateId}",
+        "arn:${Partition}:resiliencehub:${Region}:${Account}:resiliency-policy/${ResiliencyPolicyId}"
+    ]
+}

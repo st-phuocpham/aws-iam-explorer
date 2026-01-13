@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/operating-hours/${HoursOfOperationId}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}"
+    ]
+}

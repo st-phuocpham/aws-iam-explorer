@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:bedrock:${Region}:${Account}:blueprint/${BlueprintId}",
+        "arn:${Partition}:bedrock:${Region}:${Account}:data-automation-profile/${ProfileId}",
+        "arn:${Partition}:bedrock:${Region}:${Account}:data-automation-project/${ProjectId}"
+    ]
+}

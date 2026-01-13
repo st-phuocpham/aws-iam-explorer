@@ -1,0 +1,15 @@
+{
+    "budgets:CreateBudgetAction": "/json/budgets/CreateBudgetAction.json",
+    "budgets:DeleteBudgetAction": "/json/budgets/DeleteBudgetAction.json",
+    "budgets:DescribeBudgetAction": "/json/budgets/DescribeBudgetAction.json",
+    "budgets:DescribeBudgetActionHistories": "/json/budgets/DescribeBudgetActionHistories.json",
+    "budgets:DescribeBudgetActionsForAccount": "/json/budgets/DescribeBudgetActionsForAccount.json",
+    "budgets:DescribeBudgetActionsForBudget": "/json/budgets/DescribeBudgetActionsForBudget.json",
+    "budgets:ExecuteBudgetAction": "/json/budgets/ExecuteBudgetAction.json",
+    "budgets:ListTagsForResource": "/json/budgets/ListTagsForResource.json",
+    "budgets:ModifyBudget": "/json/budgets/ModifyBudget.json",
+    "budgets:TagResource": "/json/budgets/TagResource.json",
+    "budgets:UntagResource": "/json/budgets/UntagResource.json",
+    "budgets:UpdateBudgetAction": "/json/budgets/UpdateBudgetAction.json",
+    "budgets:ViewBudget": "/json/budgets/ViewBudget.json"
+}

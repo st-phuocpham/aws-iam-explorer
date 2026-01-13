@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:collaboration/${CollaborationId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}/configuredtableassociation/${ConfiguredTableAssociationId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}/idmappingtable/${IdMappingTableId}"
+    ]
+}

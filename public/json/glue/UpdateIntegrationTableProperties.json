@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:catalog/${CatalogName}",
+        "arn:${Partition}:glue:${Region}:${Account}:connection/${ConnectionName}",
+        "arn:${Partition}:glue:${Region}:${Account}:database/${DatabaseName}"
+    ]
+}

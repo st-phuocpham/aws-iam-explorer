@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:xray:${Region}:${Account}:group/${GroupName}/${Id}"
+    ]
+}

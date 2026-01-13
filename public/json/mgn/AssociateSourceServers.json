@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:mgn:${Region}:${Account}:application/${ApplicationID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:source-server/${SourceServerID}"
+    ]
+}

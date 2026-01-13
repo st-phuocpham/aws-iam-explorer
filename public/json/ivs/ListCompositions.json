@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:ivs:${Region}:${Account}:encoder-configuration/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:stage/${ResourceId}"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:instance/${InstanceId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:replace-root-volume-task/${ReplaceRootVolumeTaskId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:volume/${VolumeId}",
+        "arn:${Partition}:ec2:${Region}::image/${ImageId}",
+        "arn:${Partition}:ec2:${Region}::snapshot/${SnapshotId}"
+    ]
+}

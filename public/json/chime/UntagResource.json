@@ -1,0 +1,17 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:chime:${Region}:${AccountId}:app-instance/${AppInstanceId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:app-instance/${AppInstanceId}/bot/${AppInstanceBotId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:app-instance/${AppInstanceId}/user/${AppInstanceUserId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:app-instance/${AppInstanceId}/channel/${ChannelId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:app-instance/${AppInstanceId}/channel-flow/${ChannelFlowId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:media-insights-pipeline-configuration/${ConfigurationName}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:media-pipeline/${MediaPipelineId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:media-pipeline-kinesis-video-stream-pool/${PoolName}",
+        "arn:${Partition}:chime::${AccountId}:meeting/${MeetingId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:sma/${SipMediaApplicationId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:vc/${VoiceConnectorId}",
+        "arn:${Partition}:chime:${Region}:${AccountId}:voice-profile-domain/${VoiceProfileDomainId}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:securityhub:${Region}:${Account}:hubv2/${HubV2Id}"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:ec2::${Account}:ipam-pool/${IpamPoolId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:placement-group/${PlacementGroupName}",
+        "arn:${Partition}:ec2:${Region}:${Account}:verified-access-group/${VerifiedAccessGroupId}"
+    ]
+}

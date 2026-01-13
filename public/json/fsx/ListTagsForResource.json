@@ -1,0 +1,13 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:fsx:${Region}:${Account}:association/${FileSystemIdOrFileCacheId}/${DataRepositoryAssociationId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:backup/${BackupId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:file-cache/${FileCacheId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:file-system/${FileSystemId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:snapshot/${VolumeId}/${SnapshotId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:storage-virtual-machine/${FileSystemId}/${StorageVirtualMachineId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:task/${TaskId}",
+        "arn:${Partition}:fsx:${Region}:${Account}:volume/${FileSystemId}/${VolumeId}"
+    ]
+}

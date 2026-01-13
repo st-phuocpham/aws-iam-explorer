@@ -1,0 +1,20 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:blueprint/${BlueprintName}",
+        "arn:${Partition}:glue:${Region}:${Account}:connection/${ConnectionName}",
+        "arn:${Partition}:glue:${Region}:${Account}:crawler/${CrawlerName}",
+        "arn:${Partition}:glue:${Region}:${Account}:customEntityType/${CustomEntityTypeId}",
+        "arn:${Partition}:glue:${Region}:${Account}:dataQualityRuleset/${RulesetName}",
+        "arn:${Partition}:glue:${Region}:${Account}:devEndpoint/${DevEndpointName}",
+        "arn:${Partition}:glue:${Region}:${Account}:integration:${IntegrationId}",
+        "arn:${Partition}:glue:${Region}:${Account}:job/${JobName}",
+        "arn:${Partition}:glue:${Region}:${Account}:mlTransform/${TransformId}",
+        "arn:${Partition}:glue:${Region}:${Account}:registry/${RegistryName}",
+        "arn:${Partition}:glue:${Region}:${Account}:schema/${SchemaName}",
+        "arn:${Partition}:glue:${Region}:${Account}:session/${SessionId}",
+        "arn:${Partition}:glue:${Region}:${Account}:trigger/${TriggerName}",
+        "arn:${Partition}:glue:${Region}:${Account}:usageProfile/${UsageProfileId}",
+        "arn:${Partition}:glue:${Region}:${Account}:workflow/${WorkflowName}"
+    ]
+}

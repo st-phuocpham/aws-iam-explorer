@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:sso:::account/${AccountId}",
+        "arn:${Partition}:sso:::instance/${InstanceId}"
+    ]
+}

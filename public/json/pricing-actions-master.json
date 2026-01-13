@@ -1,0 +1,7 @@
+{
+    "pricing:DescribeServices": "/json/pricing/DescribeServices.json",
+    "pricing:GetAttributeValues": "/json/pricing/GetAttributeValues.json",
+    "pricing:GetPriceListFileUrl": "/json/pricing/GetPriceListFileUrl.json",
+    "pricing:GetProducts": "/json/pricing/GetProducts.json",
+    "pricing:ListPriceLists": "/json/pricing/ListPriceLists.json"
+}

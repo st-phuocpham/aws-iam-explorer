@@ -1,0 +1,10 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:evidently:${Region}:${Account}:project/${ProjectName}/experiment/${ExperimentName}",
+        "arn:${Partition}:evidently:${Region}:${Account}:project/${ProjectName}/feature/${FeatureName}",
+        "arn:${Partition}:evidently:${Region}:${Account}:project/${ProjectName}/launch/${LaunchName}",
+        "arn:${Partition}:evidently:${Region}:${Account}:project/${ProjectName}",
+        "arn:${Partition}:evidently:${Region}:${Account}:segment/${SegmentName}"
+    ]
+}

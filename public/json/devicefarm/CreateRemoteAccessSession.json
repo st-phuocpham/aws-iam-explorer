@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:devicefarm:${Region}::device:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:project:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}::deviceinstance:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:upload:${ResourceId}"
+    ]
+}

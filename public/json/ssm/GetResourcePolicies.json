@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:ssm:${Region}:${Account}:document/${DocumentName}",
+        "arn:${Partition}:ssm:${Region}:${Account}:opsitemgroup/default",
+        "arn:${Partition}:ssm:${Region}:${Account}:parameter/${ParameterNameWithoutLeadingSlash}"
+    ]
+}

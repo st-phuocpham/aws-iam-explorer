@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:neptune-graph:${Region}:${Account}:graph/${ResourceId}",
+        "arn:${Partition}:neptune-graph:${Region}:${Account}:graph-snapshot/${ResourceId}"
+    ]
+}

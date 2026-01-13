@@ -1,0 +1,12 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:appstream:${Region}:${Account}:app-block/${AppBlockName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:app-block-builder/${AppBlockBuilderName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:application/${ApplicationName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:fleet/${FleetName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:image/${ImageName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:image-builder/${ImageBuilderName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:stack/${StackName}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ssm-incidents::${Account}:replication-set/${ReplicationSet}"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:devicefarm:${Region}:${Account}:job:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:run:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:suite:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:test:${ResourceId}"
+    ]
+}

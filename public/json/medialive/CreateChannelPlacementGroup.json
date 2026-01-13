@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:medialive:${Region}:${Account}:channelPlacementGroup:${ClusterId}/${ChannelPlacementGroupId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:cluster:${ClusterId}"
+    ]
+}

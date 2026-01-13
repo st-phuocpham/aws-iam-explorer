@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:appfabric:${Region}:${Account}:appbundle/${AppbundleId}/appauthorization/${AppAuthorizationIdentifier}",
+        "arn:${Partition}:appfabric:${Region}:${Account}:appbundle/${AppBundleIdentifier}"
+    ]
+}

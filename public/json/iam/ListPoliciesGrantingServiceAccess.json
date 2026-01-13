@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:iam::${Account}:group/${GroupNameWithPath}",
+        "arn:${Partition}:iam::${Account}:role/${RoleNameWithPath}",
+        "arn:${Partition}:iam::${Account}:user/${UserNameWithPath}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:registry/${RegistryName}",
+        "arn:${Partition}:glue:${Region}:${Account}:schema/${SchemaName}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:bcm-data-exports:${Region}:${Account}:table/${Identifier}",
+        "arn:${Partition}:billing::${Account}:billingview/${ResourceId}"
+    ]
+}

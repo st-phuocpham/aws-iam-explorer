@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:identitystore:::membership/*",
+        "arn:${Partition}:identitystore:::group/${GroupId}",
+        "arn:${Partition}:identitystore::${Account}:identitystore/${IdentityStoreId}"
+    ]
+}

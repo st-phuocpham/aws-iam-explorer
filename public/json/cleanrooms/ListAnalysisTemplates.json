@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}/analysistemplate/${AnalysisTemplateId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}"
+    ]
+}

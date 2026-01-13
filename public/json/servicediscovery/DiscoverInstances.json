@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:servicediscovery:${Region}:${Account}:namespace/${NamespaceId}",
+        "arn:${Partition}:servicediscovery:${Region}:${Account}:service/${ServiceId}"
+    ]
+}

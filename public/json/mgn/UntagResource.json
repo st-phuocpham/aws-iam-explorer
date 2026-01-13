@@ -1,0 +1,13 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:mgn:${Region}:${Account}:application/${ApplicationID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:connector/${ConnectorID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:job/${JobID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:launch-configuration-template/${LaunchConfigurationTemplateID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:replication-configuration-template/${ReplicationConfigurationTemplateID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:source-server/${SourceServerID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:vcenter-client/${VcenterClientID}",
+        "arn:${Partition}:mgn:${Region}:${Account}:wave/${WaveID}"
+    ]
+}

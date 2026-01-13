@@ -1,0 +1,21 @@
+{
+    "mediapackage:ConfigureLogs": "/json/mediapackage/ConfigureLogs.json",
+    "mediapackage:CreateChannel": "/json/mediapackage/CreateChannel.json",
+    "mediapackage:CreateHarvestJob": "/json/mediapackage/CreateHarvestJob.json",
+    "mediapackage:CreateOriginEndpoint": "/json/mediapackage/CreateOriginEndpoint.json",
+    "mediapackage:DeleteChannel": "/json/mediapackage/DeleteChannel.json",
+    "mediapackage:DeleteOriginEndpoint": "/json/mediapackage/DeleteOriginEndpoint.json",
+    "mediapackage:DescribeChannel": "/json/mediapackage/DescribeChannel.json",
+    "mediapackage:DescribeHarvestJob": "/json/mediapackage/DescribeHarvestJob.json",
+    "mediapackage:DescribeOriginEndpoint": "/json/mediapackage/DescribeOriginEndpoint.json",
+    "mediapackage:ListChannels": "/json/mediapackage/ListChannels.json",
+    "mediapackage:ListHarvestJobs": "/json/mediapackage/ListHarvestJobs.json",
+    "mediapackage:ListOriginEndpoints": "/json/mediapackage/ListOriginEndpoints.json",
+    "mediapackage:ListTagsForResource": "/json/mediapackage/ListTagsForResource.json",
+    "mediapackage:RotateChannelCredentials": "/json/mediapackage/RotateChannelCredentials.json",
+    "mediapackage:RotateIngestEndpointCredentials": "/json/mediapackage/RotateIngestEndpointCredentials.json",
+    "mediapackage:TagResource": "/json/mediapackage/TagResource.json",
+    "mediapackage:UntagResource": "/json/mediapackage/UntagResource.json",
+    "mediapackage:UpdateChannel": "/json/mediapackage/UpdateChannel.json",
+    "mediapackage:UpdateOriginEndpoint": "/json/mediapackage/UpdateOriginEndpoint.json"
+}

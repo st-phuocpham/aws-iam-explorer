@@ -1,0 +1,10 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:sagemaker:${Region}:${Account}:action/${ActionName}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:artifact/${HashOfArtifactSource}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:context/${ContextName}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:experiment/${ExperimentName}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:experiment-trial-component/${TrialComponentName}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:batch:${Region}:${Account}:job-queue/${JobQueueName}",
+        "arn:${Partition}:batch:${Region}:${Account}:service-job/${JobId}"
+    ]
+}

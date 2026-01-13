@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:ivs:${Region}:${Account}:recording-configuration/${ResourceId}"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:ses:${Region}:${Account}:configuration-set/${ConfigurationSetName}",
+        "arn:${Partition}:ses:${Region}:${Account}:contact-list/${ContactListName}",
+        "arn:${Partition}:ses:${Region}:${Account}:custom-verification-email-template/${TemplateName}",
+        "arn:${Partition}:ses:${Region}:${Account}:dedicated-ip-pool/${DedicatedIPPool}",
+        "arn:${Partition}:ses:${Region}:${Account}:deliverability-test-report/${ReportId}",
+        "arn:${Partition}:ses:${Region}:${Account}:identity/${IdentityName}",
+        "arn:${Partition}:ses:${Region}:${Account}:template/${TemplateName}",
+        "arn:${Partition}:ses:${Region}:${Account}:tenant/${TenantName}/${TenantId}"
+    ]
+}

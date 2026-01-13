@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:sagemaker:${Region}:${Account}:experiment-trial/${TrialName}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:experiment-trial-component/${TrialComponentName}",
+        "arn:${Partition}:sagemaker:${Region}:${Account}:processing-job/${ProcessingJobName}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:batch:${Region}:${Account}:job-definition/${JobDefinitionName}",
+        "arn:${Partition}:batch:${Region}:${Account}:consumable-resource/${ConsumableResourceName}"
+    ]
+}

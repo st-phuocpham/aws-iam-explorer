@@ -1,0 +1,6 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:route53resolver:${Region}:${Account}:resolver-query-log-config/${ResourceId}"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ivs:${Region}:${Account}:encoder-configuration/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:stage/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:channel/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:storage-configuration/${ResourceId}"
+    ]
+}

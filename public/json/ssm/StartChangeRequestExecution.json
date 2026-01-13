@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ssm:${Region}:${Account}:automation-execution/${AutomationExecutionId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:document/${DocumentName}",
+        "arn:${Partition}:ssm:${Region}:${Account}:automation-definition/${AutomationDefinitionName}:${VersionId}"
+    ]
+}

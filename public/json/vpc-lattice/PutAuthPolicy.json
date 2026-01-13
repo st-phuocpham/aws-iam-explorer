@@ -1,0 +1,7 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:vpc-lattice:${Region}:${Account}:service/${ServiceId}",
+        "arn:${Partition}:vpc-lattice:${Region}:${Account}:servicenetwork/${ServiceNetworkId}"
+    ]
+}

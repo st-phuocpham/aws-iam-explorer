@@ -1,0 +1,11 @@
+{
+    "notifications-contacts:ActivateEmailContact": "/json/notifications-contacts/ActivateEmailContact.json",
+    "notifications-contacts:CreateEmailContact": "/json/notifications-contacts/CreateEmailContact.json",
+    "notifications-contacts:DeleteEmailContact": "/json/notifications-contacts/DeleteEmailContact.json",
+    "notifications-contacts:GetEmailContact": "/json/notifications-contacts/GetEmailContact.json",
+    "notifications-contacts:ListEmailContacts": "/json/notifications-contacts/ListEmailContacts.json",
+    "notifications-contacts:ListTagsForResource": "/json/notifications-contacts/ListTagsForResource.json",
+    "notifications-contacts:SendActivationCode": "/json/notifications-contacts/SendActivationCode.json",
+    "notifications-contacts:TagResource": "/json/notifications-contacts/TagResource.json",
+    "notifications-contacts:UntagResource": "/json/notifications-contacts/UntagResource.json"
+}

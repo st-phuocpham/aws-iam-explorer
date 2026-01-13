@@ -1,0 +1,8 @@
+{
+    "rds-data:BatchExecuteStatement": "/json/rds-data/BatchExecuteStatement.json",
+    "rds-data:BeginTransaction": "/json/rds-data/BeginTransaction.json",
+    "rds-data:CommitTransaction": "/json/rds-data/CommitTransaction.json",
+    "rds-data:ExecuteSql": "/json/rds-data/ExecuteSql.json",
+    "rds-data:ExecuteStatement": "/json/rds-data/ExecuteStatement.json",
+    "rds-data:RollbackTransaction": "/json/rds-data/RollbackTransaction.json"
+}

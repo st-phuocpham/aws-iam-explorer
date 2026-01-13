@@ -1,0 +1,16 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:ivs:${Region}:${Account}:channel/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:composition/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:encoder-configuration/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:ingest-configuration/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:playback-key/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:playback-restriction-policy/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:public-key/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:recording-configuration/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:stage/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:storage-configuration/${ResourceId}",
+        "arn:${Partition}:ivs:${Region}:${Account}:stream-key/${ResourceId}"
+    ]
+}

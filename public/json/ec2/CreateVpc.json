@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:vpc/${VpcId}",
+        "arn:${Partition}:ec2::${Account}:ipam-pool/${IpamPoolId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:ipv6pool-ec2/${Ipv6PoolEc2Id}"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:medialive:${Region}:${Account}:channel:${ChannelId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:channelPlacementGroup:${ClusterId}/${ChannelPlacementGroupId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:cloudwatch-alarm-template:${CloudWatchAlarmTemplateId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:cloudwatch-alarm-template-group:${CloudWatchAlarmTemplateGroupId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:cluster:${ClusterId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:eventbridge-rule-template:${EventBridgeRuleTemplateId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:eventbridge-rule-template-group:${EventBridgeRuleTemplateGroupId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:input:${InputId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:inputSecurityGroup:${InputSecurityGroupId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:multiplex:${MultiplexId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:network:${NetworkId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:node:${ClusterId}/${NodeId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:reservation:${ReservationId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:sdiSource:${SdiSourceId}",
+        "arn:${Partition}:medialive:${Region}:${Account}:signal-map:${SignalMapId}"
+    ]
+}

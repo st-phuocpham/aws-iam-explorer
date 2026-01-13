@@ -1,0 +1,22 @@
+{
+    "rum:BatchCreateRumMetricDefinitions": "/json/rum/BatchCreateRumMetricDefinitions.json",
+    "rum:BatchDeleteRumMetricDefinitions": "/json/rum/BatchDeleteRumMetricDefinitions.json",
+    "rum:BatchGetRumMetricDefinitions": "/json/rum/BatchGetRumMetricDefinitions.json",
+    "rum:CreateAppMonitor": "/json/rum/CreateAppMonitor.json",
+    "rum:DeleteAppMonitor": "/json/rum/DeleteAppMonitor.json",
+    "rum:DeleteResourcePolicy": "/json/rum/DeleteResourcePolicy.json",
+    "rum:DeleteRumMetricsDestination": "/json/rum/DeleteRumMetricsDestination.json",
+    "rum:GetAppMonitor": "/json/rum/GetAppMonitor.json",
+    "rum:GetAppMonitorData": "/json/rum/GetAppMonitorData.json",
+    "rum:GetResourcePolicy": "/json/rum/GetResourcePolicy.json",
+    "rum:ListAppMonitors": "/json/rum/ListAppMonitors.json",
+    "rum:ListRumMetricsDestinations": "/json/rum/ListRumMetricsDestinations.json",
+    "rum:ListTagsForResource": "/json/rum/ListTagsForResource.json",
+    "rum:PutResourcePolicy": "/json/rum/PutResourcePolicy.json",
+    "rum:PutRumEvents": "/json/rum/PutRumEvents.json",
+    "rum:PutRumMetricsDestination": "/json/rum/PutRumMetricsDestination.json",
+    "rum:TagResource": "/json/rum/TagResource.json",
+    "rum:UntagResource": "/json/rum/UntagResource.json",
+    "rum:UpdateAppMonitor": "/json/rum/UpdateAppMonitor.json",
+    "rum:UpdateRumMetricDefinition": "/json/rum/UpdateRumMetricDefinition.json"
+}

@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:bedrock:${Region}:${Account}:custom-model/${ResourceId}",
+        "arn:${Partition}:bedrock:${Region}::foundation-model/${ResourceId}",
+        "arn:${Partition}:bedrock:${Region}:${Account}:provisioned-model/${ResourceId}"
+    ]
+}

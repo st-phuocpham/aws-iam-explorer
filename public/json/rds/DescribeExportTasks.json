@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:rds:${Region}:${Account}:cluster:${DbClusterInstanceName}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-snapshot:${ClusterSnapshotName}",
+        "arn:${Partition}:rds:${Region}:${Account}:snapshot:${SnapshotName}"
+    ]
+}

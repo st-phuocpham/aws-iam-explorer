@@ -1,0 +1,18 @@
+{
+    "sts:AssumeRole": "/json/sts/AssumeRole.json",
+    "sts:AssumeRoleWithSAML": "/json/sts/AssumeRoleWithSAML.json",
+    "sts:AssumeRoleWithWebIdentity": "/json/sts/AssumeRoleWithWebIdentity.json",
+    "sts:AssumeRoot": "/json/sts/AssumeRoot.json",
+    "sts:DecodeAuthorizationMessage": "/json/sts/DecodeAuthorizationMessage.json",
+    "sts:GetAccessKeyInfo": "/json/sts/GetAccessKeyInfo.json",
+    "sts:GetCallerIdentity": "/json/sts/GetCallerIdentity.json",
+    "sts:GetDelegatedAccessToken": "/json/sts/GetDelegatedAccessToken.json",
+    "sts:GetFederationToken": "/json/sts/GetFederationToken.json",
+    "sts:GetServiceBearerToken": "/json/sts/GetServiceBearerToken.json",
+    "sts:GetSessionToken": "/json/sts/GetSessionToken.json",
+    "sts:GetWebIdentityToken": "/json/sts/GetWebIdentityToken.json",
+    "sts:SetContext": "/json/sts/SetContext.json",
+    "sts:SetSourceIdentity": "/json/sts/SetSourceIdentity.json",
+    "sts:TagGetWebIdentityToken": "/json/sts/TagGetWebIdentityToken.json",
+    "sts:TagSession": "/json/sts/TagSession.json"
+}

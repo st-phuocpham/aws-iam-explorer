@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:rolesanywhere:${Region}:${Account}:crl/${CrlId}",
+        "arn:${Partition}:rolesanywhere:${Region}:${Account}:profile/${ProfileId}",
+        "arn:${Partition}:rolesanywhere:${Region}:${Account}:subject/${SubjectId}",
+        "arn:${Partition}:rolesanywhere:${Region}:${Account}:trust-anchor/${TrustAnchorId}"
+    ]
+}

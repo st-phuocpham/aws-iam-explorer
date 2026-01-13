@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:rds:${Region}:${Account}:cluster:${DbClusterInstanceName}",
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-pg:${ClusterParameterGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:og:${OptionGroupName}",
+        "arn:${Partition}:rds:${Region}:${Account}:subgrp:${SubnetGroupName}"
+    ]
+}

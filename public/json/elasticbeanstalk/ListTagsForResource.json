@@ -1,0 +1,10 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:elasticbeanstalk:${Region}:${Account}:application/${ApplicationName}",
+        "arn:${Partition}:elasticbeanstalk:${Region}:${Account}:applicationversion/${ApplicationName}/${VersionLabel}",
+        "arn:${Partition}:elasticbeanstalk:${Region}:${Account}:configurationtemplate/${ApplicationName}/${TemplateName}",
+        "arn:${Partition}:elasticbeanstalk:${Region}:${Account}:environment/${ApplicationName}/${EnvironmentName}",
+        "arn:${Partition}:elasticbeanstalk:${Region}::platform/${PlatformNameWithVersion}"
+    ]
+}

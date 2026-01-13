@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:quicksight:${Region}:${Account}:namespace/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:dashboard/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:theme/${ResourceId}",
+        "arn:${Partition}:quicksight:${Region}:${Account}:topic/${ResourceId}"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:network-interface/${NetworkInterfaceId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:subnet/${SubnetId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:security-group/${SecurityGroupId}"
+    ]
+}

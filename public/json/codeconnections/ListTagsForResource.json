@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:codeconnections:${Region}:${Account}:connection/${ConnectionId}",
+        "arn:${Partition}:codeconnections:${Region}:${Account}:host/${HostId}",
+        "arn:${Partition}:codeconnections:${Region}:${Account}:repository-link/${RepositoryLinkId}"
+    ]
+}

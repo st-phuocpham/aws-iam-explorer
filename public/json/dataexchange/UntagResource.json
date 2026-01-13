@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:dataexchange:${Region}:${Account}:data-grants/${DataGrantId}",
+        "arn:${Partition}:dataexchange:${Region}:${Account}:data-sets/${DataSetId}",
+        "arn:${Partition}:dataexchange:${Region}:${Account}:event-actions/${EventActionId}",
+        "arn:${Partition}:dataexchange:${Region}:${Account}:data-sets/${DataSetId}/revisions/${RevisionId}"
+    ]
+}

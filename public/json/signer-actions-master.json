@@ -1,0 +1,21 @@
+{
+    "signer:AddProfilePermission": "/json/signer/AddProfilePermission.json",
+    "signer:CancelSigningProfile": "/json/signer/CancelSigningProfile.json",
+    "signer:DescribeSigningJob": "/json/signer/DescribeSigningJob.json",
+    "signer:GetRevocationStatus": "/json/signer/GetRevocationStatus.json",
+    "signer:GetSigningPlatform": "/json/signer/GetSigningPlatform.json",
+    "signer:GetSigningProfile": "/json/signer/GetSigningProfile.json",
+    "signer:ListProfilePermissions": "/json/signer/ListProfilePermissions.json",
+    "signer:ListSigningJobs": "/json/signer/ListSigningJobs.json",
+    "signer:ListSigningPlatforms": "/json/signer/ListSigningPlatforms.json",
+    "signer:ListSigningProfiles": "/json/signer/ListSigningProfiles.json",
+    "signer:ListTagsForResource": "/json/signer/ListTagsForResource.json",
+    "signer:PutSigningProfile": "/json/signer/PutSigningProfile.json",
+    "signer:RemoveProfilePermission": "/json/signer/RemoveProfilePermission.json",
+    "signer:RevokeSignature": "/json/signer/RevokeSignature.json",
+    "signer:RevokeSigningProfile": "/json/signer/RevokeSigningProfile.json",
+    "signer:SignPayload": "/json/signer/SignPayload.json",
+    "signer:StartSigningJob": "/json/signer/StartSigningJob.json",
+    "signer:TagResource": "/json/signer/TagResource.json",
+    "signer:UntagResource": "/json/signer/UntagResource.json"
+}

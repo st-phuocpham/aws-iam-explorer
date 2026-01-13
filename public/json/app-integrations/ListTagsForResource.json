@@ -1,0 +1,10 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:app-integrations:${Region}:${Account}:application/${ApplicationId}",
+        "arn:${Partition}:app-integrations:${Region}:${Account}:data-integration/${DataIntegrationId}",
+        "arn:${Partition}:app-integrations:${Region}:${Account}:data-integration-association/${DataIntegrationId}/${ResourceId}",
+        "arn:${Partition}:app-integrations:${Region}:${Account}:event-integration/${EventIntegrationName}",
+        "arn:${Partition}:app-integrations:${Region}:${Account}:event-integration-association/${EventIntegrationName}/${ResourceId}"
+    ]
+}

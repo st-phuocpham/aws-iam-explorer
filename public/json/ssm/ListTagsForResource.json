@@ -1,0 +1,14 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:ssm:${Region}:${Account}:association/${AssociationId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:automation-execution/${AutomationExecutionId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:document/${DocumentName}",
+        "arn:${Partition}:ssm:${Region}:${Account}:maintenancewindow/${ResourceId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:managed-instance/${InstanceId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:opsitem/${ResourceId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:opsmetadata/${ResourceId}",
+        "arn:${Partition}:ssm:${Region}:${Account}:parameter/${ParameterNameWithoutLeadingSlash}",
+        "arn:${Partition}:ssm:${Region}:${Account}:patchbaseline/${PatchBaselineIdResourceId}"
+    ]
+}

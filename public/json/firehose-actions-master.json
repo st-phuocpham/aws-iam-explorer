@@ -1,0 +1,14 @@
+{
+    "firehose:CreateDeliveryStream": "/json/firehose/CreateDeliveryStream.json",
+    "firehose:DeleteDeliveryStream": "/json/firehose/DeleteDeliveryStream.json",
+    "firehose:DescribeDeliveryStream": "/json/firehose/DescribeDeliveryStream.json",
+    "firehose:ListDeliveryStreams": "/json/firehose/ListDeliveryStreams.json",
+    "firehose:ListTagsForDeliveryStream": "/json/firehose/ListTagsForDeliveryStream.json",
+    "firehose:PutRecord": "/json/firehose/PutRecord.json",
+    "firehose:PutRecordBatch": "/json/firehose/PutRecordBatch.json",
+    "firehose:StartDeliveryStreamEncryption": "/json/firehose/StartDeliveryStreamEncryption.json",
+    "firehose:StopDeliveryStreamEncryption": "/json/firehose/StopDeliveryStreamEncryption.json",
+    "firehose:TagDeliveryStream": "/json/firehose/TagDeliveryStream.json",
+    "firehose:UntagDeliveryStream": "/json/firehose/UntagDeliveryStream.json",
+    "firehose:UpdateDestination": "/json/firehose/UpdateDestination.json"
+}

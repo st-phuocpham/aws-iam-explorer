@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:appstream:${Region}:${Account}:application/${ApplicationName}",
+        "arn:${Partition}:appstream:${Region}:${Account}:fleet/${FleetName}"
+    ]
+}

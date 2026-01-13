@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:kendra:${Region}:${Account}:index/${IndexId}/faq/${FaqId}",
+        "arn:${Partition}:kendra:${Region}:${Account}:index/${IndexId}"
+    ]
+}

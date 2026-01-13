@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:redshift-serverless:${Region}:${Account}:namespace/${NamespaceId}",
+        "arn:${Partition}:redshift-serverless:${Region}:${Account}:recoverypoint/${RecoveryPointId}",
+        "arn:${Partition}:redshift-serverless:${Region}:${Account}:snapshot/${SnapshotId}",
+        "arn:${Partition}:redshift-serverless:${Region}:${Account}:workgroup/${WorkgroupId}"
+    ]
+}

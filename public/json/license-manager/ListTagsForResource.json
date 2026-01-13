@@ -1,0 +1,11 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:license-manager::${Account}:grant:${GrantId}",
+        "arn:${Partition}:license-manager::${Account}:license:${LicenseId}",
+        "arn:${Partition}:license-manager:${Region}:${Account}:license-asset-group:${LicenseAssetGroupId}",
+        "arn:${Partition}:license-manager:${Region}:${Account}:license-asset-ruleset:${LicenseAssetRulesetId}",
+        "arn:${Partition}:license-manager:${Region}:${Account}:license-configuration:${LicenseConfigurationId}",
+        "arn:${Partition}:license-manager:${Region}:${Account}:report-generator:${ReportGeneratorId}"
+    ]
+}

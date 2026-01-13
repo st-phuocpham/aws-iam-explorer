@@ -1,0 +1,11 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:customer-gateway/${CustomerGatewayId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-connection/${VpnConnectionId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:transit-gateway/${TransitGatewayId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:transit-gateway-attachment/${TransitGatewayAttachmentId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-concentrator/${VpnConcentratorId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-gateway/${VpnGatewayId}"
+    ]
+}

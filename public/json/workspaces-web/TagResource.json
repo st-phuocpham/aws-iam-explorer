@@ -1,0 +1,15 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:browserSettings/${BrowserSettingsId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:dataProtectionSettings/${DataProtectionSettingsId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:identityProvider/${PortalId}/${IdentityProviderId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:ipAccessSettings/${IpAccessSettingsId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:networkSettings/${NetworkSettingsId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:portal/${PortalId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:sessionLogger/${SessionLoggerId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:trustStore/${TrustStoreId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:userAccessLoggingSettings/${UserAccessLoggingSettingsId}",
+        "arn:${Partition}:workspaces-web:${Region}:${Account}:userSettings/${UserSettingsId}"
+    ]
+}

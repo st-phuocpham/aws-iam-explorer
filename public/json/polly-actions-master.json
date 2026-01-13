@@ -1,0 +1,11 @@
+{
+    "polly:DeleteLexicon": "/json/polly/DeleteLexicon.json",
+    "polly:DescribeVoices": "/json/polly/DescribeVoices.json",
+    "polly:GetLexicon": "/json/polly/GetLexicon.json",
+    "polly:GetSpeechSynthesisTask": "/json/polly/GetSpeechSynthesisTask.json",
+    "polly:ListLexicons": "/json/polly/ListLexicons.json",
+    "polly:ListSpeechSynthesisTasks": "/json/polly/ListSpeechSynthesisTasks.json",
+    "polly:PutLexicon": "/json/polly/PutLexicon.json",
+    "polly:StartSpeechSynthesisTask": "/json/polly/StartSpeechSynthesisTask.json",
+    "polly:SynthesizeSpeech": "/json/polly/SynthesizeSpeech.json"
+}

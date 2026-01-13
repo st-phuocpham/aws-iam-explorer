@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:lambda:${Region}:${Account}:capacity-provider:${CapacityProviderName}",
+        "arn:${Partition}:lambda:${Region}:${Account}:code-signing-config:${CodeSigningConfigId}",
+        "arn:${Partition}:lambda:${Region}:${Account}:event-source-mapping:${UUID}",
+        "arn:${Partition}:lambda:${Region}:${Account}:function:${FunctionName}"
+    ]
+}

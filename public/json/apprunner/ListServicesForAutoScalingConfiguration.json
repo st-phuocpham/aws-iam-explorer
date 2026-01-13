@@ -1,0 +1,6 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:apprunner:${Region}:${Account}:autoscalingconfiguration/${AutoscalingConfigurationName}/${AutoscalingConfigurationVersion}/${AutoscalingConfigurationId}"
+    ]
+}

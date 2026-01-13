@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:ram:${Region}:${Account}:permission/${ResourcePath}",
+        "arn:${Partition}:ram::${Account}:permission/${ResourcePath}"
+    ]
+}

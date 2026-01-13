@@ -1,0 +1,16 @@
+{
+    "ssm-quicksetup:CreateConfigurationManager": "/json/ssm-quicksetup/CreateConfigurationManager.json",
+    "ssm-quicksetup:DeleteConfigurationManager": "/json/ssm-quicksetup/DeleteConfigurationManager.json",
+    "ssm-quicksetup:GetConfiguration": "/json/ssm-quicksetup/GetConfiguration.json",
+    "ssm-quicksetup:GetConfigurationManager": "/json/ssm-quicksetup/GetConfigurationManager.json",
+    "ssm-quicksetup:GetServiceSettings": "/json/ssm-quicksetup/GetServiceSettings.json",
+    "ssm-quicksetup:ListConfigurationManagers": "/json/ssm-quicksetup/ListConfigurationManagers.json",
+    "ssm-quicksetup:ListConfigurations": "/json/ssm-quicksetup/ListConfigurations.json",
+    "ssm-quicksetup:ListQuickSetupTypes": "/json/ssm-quicksetup/ListQuickSetupTypes.json",
+    "ssm-quicksetup:ListTagsForResource": "/json/ssm-quicksetup/ListTagsForResource.json",
+    "ssm-quicksetup:TagResource": "/json/ssm-quicksetup/TagResource.json",
+    "ssm-quicksetup:UntagResource": "/json/ssm-quicksetup/UntagResource.json",
+    "ssm-quicksetup:UpdateConfigurationDefinition": "/json/ssm-quicksetup/UpdateConfigurationDefinition.json",
+    "ssm-quicksetup:UpdateConfigurationManager": "/json/ssm-quicksetup/UpdateConfigurationManager.json",
+    "ssm-quicksetup:UpdateServiceSettings": "/json/ssm-quicksetup/UpdateServiceSettings.json"
+}

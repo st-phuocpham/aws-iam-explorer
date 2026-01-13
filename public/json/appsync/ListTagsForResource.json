@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:appsync:${Region}:${Account}:apis/${ApiId}",
+        "arn:${Partition}:appsync:${Region}:${Account}:apis/${ApiId}/channelNamespace/${ChannelNamespaceName}",
+        "arn:${Partition}:appsync:${Region}:${Account}:domainnames/${DomainName}",
+        "arn:${Partition}:appsync:${Region}:${Account}:apis/${GraphQLAPIId}"
+    ]
+}

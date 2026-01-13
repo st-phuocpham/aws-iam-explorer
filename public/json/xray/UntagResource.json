@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:xray:${Region}:${Account}:group/${GroupName}/${Id}",
+        "arn:${Partition}:xray:${Region}:${Account}:sampling-rule/${SamplingRuleName}"
+    ]
+}

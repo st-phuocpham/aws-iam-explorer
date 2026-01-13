@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:dataQualityRuleset/${RulesetName}",
+        "arn:${Partition}:glue:${Region}:${Account}:job/${JobName}"
+    ]
+}

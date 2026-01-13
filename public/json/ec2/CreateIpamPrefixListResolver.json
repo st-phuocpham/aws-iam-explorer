@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2::${Account}:ipam/${IpamId}",
+        "arn:${Partition}:ec2::${Account}:ipam-prefix-list-resolver/${IpamPrefixListResolverId}",
+        "arn:${Partition}:ec2::${Account}:ipam-scope/${IpamScopeId}"
+    ]
+}

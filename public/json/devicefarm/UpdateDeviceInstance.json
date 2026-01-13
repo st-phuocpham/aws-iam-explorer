@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:devicefarm:${Region}::deviceinstance:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:instanceprofile:${ResourceId}"
+    ]
+}

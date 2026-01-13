@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:auditmanager:${Region}:${Account}:assessment/${AssessmentId}",
+        "arn:${Partition}:auditmanager:${Region}:${Account}:assessmentFramework/${AssessmentFrameworkId}",
+        "arn:${Partition}:auditmanager:${Region}:${Account}:control/${ControlId}"
+    ]
+}

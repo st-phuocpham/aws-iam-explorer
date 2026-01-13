@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:elasticache:${Region}:${Account}:serverlesscache:${ServerlessCacheName}",
+        "arn:${Partition}:elasticache:${Region}:${Account}:serverlesscachesnapshot:${ServerlessCacheSnapshotName}",
+        "arn:${Partition}:elasticache:${Region}:${Account}:snapshot:${SnapshotName}",
+        "arn:${Partition}:elasticache:${Region}:${Account}:usergroup:${UserGroupId}"
+    ]
+}

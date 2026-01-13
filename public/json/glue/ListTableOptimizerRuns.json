@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:database/${DatabaseName}",
+        "arn:${Partition}:glue:${Region}:${Account}:catalog",
+        "arn:${Partition}:glue:${Region}:${Account}:table/${DatabaseName}/${TableName}"
+    ]
+}

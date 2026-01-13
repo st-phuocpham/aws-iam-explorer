@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:synthetics:${Region}:${Account}:canary:${CanaryName}",
+        "arn:${Partition}:synthetics:${Region}:${Account}:group:${GroupId}"
+    ]
+}

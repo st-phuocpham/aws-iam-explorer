@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:securityhub:${Region}:${Account}:automation-rule/${AutomationRuleId}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:configuration-policy/${ConfigurationPolicyId}",
+        "arn:${Partition}:securityhub:${Region}:${Account}:hub/default"
+    ]
+}

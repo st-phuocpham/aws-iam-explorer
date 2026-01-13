@@ -1,0 +1,7 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}/stream/${StreamLabel}",
+        "arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}"
+    ]
+}

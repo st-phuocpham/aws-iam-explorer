@@ -1,0 +1,14 @@
+{
+    "cur:DeleteReportDefinition": "/json/cur/DeleteReportDefinition.json",
+    "cur:DescribeReportDefinitions": "/json/cur/DescribeReportDefinitions.json",
+    "cur:GetClassicReport": "/json/cur/GetClassicReport.json",
+    "cur:GetClassicReportPreferences": "/json/cur/GetClassicReportPreferences.json",
+    "cur:GetUsageReport": "/json/cur/GetUsageReport.json",
+    "cur:ListTagsForResource": "/json/cur/ListTagsForResource.json",
+    "cur:ModifyReportDefinition": "/json/cur/ModifyReportDefinition.json",
+    "cur:PutClassicReportPreferences": "/json/cur/PutClassicReportPreferences.json",
+    "cur:PutReportDefinition": "/json/cur/PutReportDefinition.json",
+    "cur:TagResource": "/json/cur/TagResource.json",
+    "cur:UntagResource": "/json/cur/UntagResource.json",
+    "cur:ValidateReportDestination": "/json/cur/ValidateReportDestination.json"
+}

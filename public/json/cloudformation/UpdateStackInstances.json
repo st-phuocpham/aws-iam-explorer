@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:cloudformation:${Region}:${Account}:stackset/${StackSetName}:${Id}",
+        "arn:${Partition}:cloudformation:${Region}:${Account}:stackset-target/${StackSetTarget}",
+        "arn:${Partition}:cloudformation:${Region}:${Account}:type/resource/${Type}"
+    ]
+}

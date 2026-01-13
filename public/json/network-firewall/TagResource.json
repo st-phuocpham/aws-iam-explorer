@@ -1,0 +1,14 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:network-firewall:${Region}:${Account}:firewall/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:firewall-policy/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:proxy/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:proxy-configuration/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:proxy-rule-group/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:stateful-rulegroup/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:stateless-rulegroup/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:tls-configuration/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:vpc-endpoint-association/${Name}"
+    ]
+}

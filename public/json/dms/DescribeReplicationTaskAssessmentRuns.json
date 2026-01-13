@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:dms:${Region}:${Account}:rep:*",
+        "arn:${Partition}:dms:${Region}:${Account}:task:*",
+        "arn:${Partition}:dms:${Region}:${Account}:assessment-run:*"
+    ]
+}

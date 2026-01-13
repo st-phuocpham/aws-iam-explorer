@@ -1,0 +1,8 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:cloudwatch:${Region}:${Account}:alarm:${AlarmName}",
+        "arn:${Partition}:cloudwatch:${Region}:${Account}:insight-rule/${InsightRuleName}",
+        "arn:${Partition}:cloudwatch:${Region}:${Account}:slo/${SloName}"
+    ]
+}

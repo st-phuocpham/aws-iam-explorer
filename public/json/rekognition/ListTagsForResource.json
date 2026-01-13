@@ -1,0 +1,10 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:rekognition:${Region}:${Account}:collection/${CollectionId}",
+        "arn:${Partition}:rekognition:${Region}:${Account}:project/${ProjectName}/dataset/${DatasetType}/${CreationTimestamp}",
+        "arn:${Partition}:rekognition:${Region}:${Account}:project/${ProjectName}/${CreationTimestamp}",
+        "arn:${Partition}:rekognition:${Region}:${Account}:project/${ProjectName}/version/${VersionName}/${CreationTimestamp}",
+        "arn:${Partition}:rekognition:${Region}:${Account}:streamprocessor/${StreamprocessorId}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/domain-object-types/${ObjectTypeName}",
+        "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}"
+    ]
+}

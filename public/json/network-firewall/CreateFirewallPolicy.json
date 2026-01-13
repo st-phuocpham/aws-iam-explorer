@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:network-firewall:${Region}:${Account}:firewall-policy/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:stateful-rulegroup/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:stateless-rulegroup/${Name}",
+        "arn:${Partition}:network-firewall:${Region}:${Account}:tls-configuration/${Name}"
+    ]
+}

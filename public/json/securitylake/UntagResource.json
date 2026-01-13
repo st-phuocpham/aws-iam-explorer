@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:securitylake:${Region}:${Account}:data-lake/default",
+        "arn:${Partition}:securitylake:${Region}:${Account}:subscriber/${SubscriberId}"
+    ]
+}

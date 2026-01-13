@@ -1,0 +1,19 @@
+{
+    "mediapackage-vod:ConfigureLogs": "/json/mediapackage-vod/ConfigureLogs.json",
+    "mediapackage-vod:CreateAsset": "/json/mediapackage-vod/CreateAsset.json",
+    "mediapackage-vod:CreatePackagingConfiguration": "/json/mediapackage-vod/CreatePackagingConfiguration.json",
+    "mediapackage-vod:CreatePackagingGroup": "/json/mediapackage-vod/CreatePackagingGroup.json",
+    "mediapackage-vod:DeleteAsset": "/json/mediapackage-vod/DeleteAsset.json",
+    "mediapackage-vod:DeletePackagingConfiguration": "/json/mediapackage-vod/DeletePackagingConfiguration.json",
+    "mediapackage-vod:DeletePackagingGroup": "/json/mediapackage-vod/DeletePackagingGroup.json",
+    "mediapackage-vod:DescribeAsset": "/json/mediapackage-vod/DescribeAsset.json",
+    "mediapackage-vod:DescribePackagingConfiguration": "/json/mediapackage-vod/DescribePackagingConfiguration.json",
+    "mediapackage-vod:DescribePackagingGroup": "/json/mediapackage-vod/DescribePackagingGroup.json",
+    "mediapackage-vod:ListAssets": "/json/mediapackage-vod/ListAssets.json",
+    "mediapackage-vod:ListPackagingConfigurations": "/json/mediapackage-vod/ListPackagingConfigurations.json",
+    "mediapackage-vod:ListPackagingGroups": "/json/mediapackage-vod/ListPackagingGroups.json",
+    "mediapackage-vod:ListTagsForResource": "/json/mediapackage-vod/ListTagsForResource.json",
+    "mediapackage-vod:TagResource": "/json/mediapackage-vod/TagResource.json",
+    "mediapackage-vod:UntagResource": "/json/mediapackage-vod/UntagResource.json",
+    "mediapackage-vod:UpdatePackagingGroup": "/json/mediapackage-vod/UpdatePackagingGroup.json"
+}

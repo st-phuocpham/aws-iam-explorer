@@ -1,0 +1,14 @@
+{
+    "networkmonitor:CreateMonitor": "/json/networkmonitor/CreateMonitor.json",
+    "networkmonitor:CreateProbe": "/json/networkmonitor/CreateProbe.json",
+    "networkmonitor:DeleteMonitor": "/json/networkmonitor/DeleteMonitor.json",
+    "networkmonitor:DeleteProbe": "/json/networkmonitor/DeleteProbe.json",
+    "networkmonitor:GetMonitor": "/json/networkmonitor/GetMonitor.json",
+    "networkmonitor:GetProbe": "/json/networkmonitor/GetProbe.json",
+    "networkmonitor:ListMonitors": "/json/networkmonitor/ListMonitors.json",
+    "networkmonitor:ListTagsForResource": "/json/networkmonitor/ListTagsForResource.json",
+    "networkmonitor:TagResource": "/json/networkmonitor/TagResource.json",
+    "networkmonitor:UntagResource": "/json/networkmonitor/UntagResource.json",
+    "networkmonitor:UpdateMonitor": "/json/networkmonitor/UpdateMonitor.json",
+    "networkmonitor:UpdateProbe": "/json/networkmonitor/UpdateProbe.json"
+}

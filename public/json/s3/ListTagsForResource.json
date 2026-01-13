@@ -1,0 +1,11 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:s3:${Region}:${Account}:access-grants/default/grant/${Token}",
+        "arn:${Partition}:s3:${Region}:${Account}:access-grants/default",
+        "arn:${Partition}:s3:${Region}:${Account}:access-grants/default/location/${Token}",
+        "arn:${Partition}:s3:${Region}:${Account}:accesspoint/${AccessPointName}",
+        "arn:${Partition}:s3:::${BucketName}",
+        "arn:${Partition}:s3:${Region}:${Account}:storage-lens-group/${Name}"
+    ]
+}

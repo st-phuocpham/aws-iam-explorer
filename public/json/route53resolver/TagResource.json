@@ -1,0 +1,14 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:route53resolver:${Region}:${Account}:firewall-config/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:firewall-domain-list/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:firewall-rule-group/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:firewall-rule-group-association/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:outpost-resolver/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:resolver-dnssec-config/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:resolver-endpoint/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:resolver-query-log-config/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:resolver-rule/${ResourceId}"
+    ]
+}

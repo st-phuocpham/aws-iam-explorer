@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:mediapackage-vod:${Region}:${Account}:assets/${AssetIdentifier}"
+    ]
+}

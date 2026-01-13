@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:sso:::account/${AccountId}",
+        "arn:${Partition}:sso:::instance/${InstanceId}",
+        "arn:${Partition}:sso:::permissionSet/${InstanceId}/${PermissionSetId}"
+    ]
+}

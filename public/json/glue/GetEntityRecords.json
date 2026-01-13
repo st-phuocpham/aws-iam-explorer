@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:glue:${Region}:${Account}:catalog/${CatalogName}",
+        "arn:${Partition}:glue:${Region}:${Account}:connection/${ConnectionName}"
+    ]
+}

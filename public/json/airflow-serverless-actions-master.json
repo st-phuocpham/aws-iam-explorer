@@ -1,0 +1,17 @@
+{
+    "airflow-serverless:CreateWorkflow": "/json/airflow-serverless/CreateWorkflow.json",
+    "airflow-serverless:DeleteWorkflow": "/json/airflow-serverless/DeleteWorkflow.json",
+    "airflow-serverless:GetTaskInstance": "/json/airflow-serverless/GetTaskInstance.json",
+    "airflow-serverless:GetWorkflow": "/json/airflow-serverless/GetWorkflow.json",
+    "airflow-serverless:GetWorkflowRun": "/json/airflow-serverless/GetWorkflowRun.json",
+    "airflow-serverless:ListTagsForResource": "/json/airflow-serverless/ListTagsForResource.json",
+    "airflow-serverless:ListTaskInstances": "/json/airflow-serverless/ListTaskInstances.json",
+    "airflow-serverless:ListWorkflowRuns": "/json/airflow-serverless/ListWorkflowRuns.json",
+    "airflow-serverless:ListWorkflowVersions": "/json/airflow-serverless/ListWorkflowVersions.json",
+    "airflow-serverless:ListWorkflows": "/json/airflow-serverless/ListWorkflows.json",
+    "airflow-serverless:StartWorkflowRun": "/json/airflow-serverless/StartWorkflowRun.json",
+    "airflow-serverless:StopWorkflowRun": "/json/airflow-serverless/StopWorkflowRun.json",
+    "airflow-serverless:TagResource": "/json/airflow-serverless/TagResource.json",
+    "airflow-serverless:UntagResource": "/json/airflow-serverless/UntagResource.json",
+    "airflow-serverless:UpdateWorkflow": "/json/airflow-serverless/UpdateWorkflow.json"
+}

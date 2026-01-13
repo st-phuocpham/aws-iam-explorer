@@ -1,0 +1,11 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:drs:${Region}:${Account}:job/${JobID}",
+        "arn:${Partition}:drs:${Region}:${Account}:launch-configuration-template/${LaunchConfigurationTemplateID}",
+        "arn:${Partition}:drs:${Region}:${Account}:recovery-instance/${RecoveryInstanceID}",
+        "arn:${Partition}:drs:${Region}:${Account}:replication-configuration-template/${ReplicationConfigurationTemplateID}",
+        "arn:${Partition}:drs:${Region}:${Account}:source-network/${SourceNetworkID}",
+        "arn:${Partition}:drs:${Region}:${Account}:source-server/${SourceServerID}"
+    ]
+}

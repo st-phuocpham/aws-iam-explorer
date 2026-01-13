@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:networkmonitor:${Region}:${Account}:probe/${ProbeId}"
+    ]
+}

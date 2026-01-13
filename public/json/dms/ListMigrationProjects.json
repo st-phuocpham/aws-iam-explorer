@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:dms:${Region}:${Account}:data-provider:*",
+        "arn:${Partition}:dms:${Region}:${Account}:instance-profile:*",
+        "arn:${Partition}:dms:${Region}:${Account}:migration-project:*"
+    ]
+}

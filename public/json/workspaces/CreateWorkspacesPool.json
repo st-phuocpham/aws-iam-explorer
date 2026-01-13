@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:workspaces:${Region}:${Account}:directory/${DirectoryId}",
+        "arn:${Partition}:workspaces:${Region}:${Account}:workspacebundle/${BundleId}",
+        "arn:${Partition}:workspaces:${Region}:${Account}:workspacespool/${PoolId}"
+    ]
+}

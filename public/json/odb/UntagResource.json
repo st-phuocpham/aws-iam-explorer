@@ -1,0 +1,11 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:odb:${Region}:${Account}:cloud-autonomous-vm-cluster/${CloudAutonomousVmClusterId}",
+        "arn:${Partition}:odb:${Region}:${Account}:cloud-exadata-infrastructure/${CloudExadataInfrastructureId}",
+        "arn:${Partition}:odb:${Region}:${Account}:cloud-vm-cluster/${CloudVmClusterId}",
+        "arn:${Partition}:odb:${Region}:${Account}:db-node/${DbNodeId}",
+        "arn:${Partition}:odb:${Region}:${Account}:odb-network/${OdbNetworkId}",
+        "arn:${Partition}:odb:${Region}:${Account}:odb-peering-connection/${OdbPeeringConnectionId}"
+    ]
+}

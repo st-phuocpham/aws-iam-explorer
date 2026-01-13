@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:reserved-instances/${ReservationId}"
+    ]
+}

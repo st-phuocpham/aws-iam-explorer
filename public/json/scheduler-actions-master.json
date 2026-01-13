@@ -1,0 +1,14 @@
+{
+    "scheduler:CreateSchedule": "/json/scheduler/CreateSchedule.json",
+    "scheduler:CreateScheduleGroup": "/json/scheduler/CreateScheduleGroup.json",
+    "scheduler:DeleteSchedule": "/json/scheduler/DeleteSchedule.json",
+    "scheduler:DeleteScheduleGroup": "/json/scheduler/DeleteScheduleGroup.json",
+    "scheduler:GetSchedule": "/json/scheduler/GetSchedule.json",
+    "scheduler:GetScheduleGroup": "/json/scheduler/GetScheduleGroup.json",
+    "scheduler:ListScheduleGroups": "/json/scheduler/ListScheduleGroups.json",
+    "scheduler:ListSchedules": "/json/scheduler/ListSchedules.json",
+    "scheduler:ListTagsForResource": "/json/scheduler/ListTagsForResource.json",
+    "scheduler:TagResource": "/json/scheduler/TagResource.json",
+    "scheduler:UntagResource": "/json/scheduler/UntagResource.json",
+    "scheduler:UpdateSchedule": "/json/scheduler/UpdateSchedule.json"
+}

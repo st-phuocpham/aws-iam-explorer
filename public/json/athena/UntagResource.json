@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:athena:${Region}:${Account}:capacity-reservation/${CapacityReservationName}",
+        "arn:${Partition}:athena:${Region}:${Account}:datacatalog/${DataCatalogName}",
+        "arn:${Partition}:athena:${Region}:${Account}:workgroup/${WorkGroupName}/session/${SessionId}",
+        "arn:${Partition}:athena:${Region}:${Account}:workgroup/${WorkGroupName}"
+    ]
+}

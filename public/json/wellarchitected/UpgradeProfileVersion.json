@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:wellarchitected:${Region}:${Account}:profile/${ResourceId}",
+        "arn:${Partition}:wellarchitected:${Region}:${Account}:workload/${ResourceId}"
+    ]
+}

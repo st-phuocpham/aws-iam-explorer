@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:jobTemplates/${JobTemplateName}",
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:presets/${PresetName}",
+        "arn:${Partition}:mediaconvert:${Region}:${Account}:queues/${QueueName}"
+    ]
+}

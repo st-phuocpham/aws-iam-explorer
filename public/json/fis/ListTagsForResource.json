@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:fis:${Region}:${Account}:action/${Id}",
+        "arn:${Partition}:fis:${Region}:${Account}:experiment/${Id}",
+        "arn:${Partition}:fis:${Region}:${Account}:experiment-template/${Id}"
+    ]
+}

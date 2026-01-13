@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:neptune-graph:${Region}:${Account}:export-task/${ResourceId}"
+    ]
+}

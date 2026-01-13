@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:controltower:${Region}:${Account}:enabledbaseline/${EnabledBaselineId}",
+        "arn:${Partition}:controltower:${Region}:${Account}:enabledcontrol/${EnabledControlId}",
+        "arn:${Partition}:controltower:${Region}:${Account}:landingzone/${LandingZoneId}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:cloud9:${Region}:${Account}:environment:${ResourceId}"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:route53resolver:${Region}:${Account}:autodefined-rule/${ResourceId}",
+        "arn:${Partition}:route53resolver:${Region}:${Account}:resolver-rule/${ResourceId}"
+    ]
+}

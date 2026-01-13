@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:iot:${Region}:${Account}:package/${PackageName}",
+        "arn:${Partition}:iot:${Region}:${Account}:package/${PackageName}/version/${VersionName}"
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "elastictranscoder:CancelJob": "/json/elastictranscoder/CancelJob.json",
+    "elastictranscoder:CreateJob": "/json/elastictranscoder/CreateJob.json",
+    "elastictranscoder:CreatePipeline": "/json/elastictranscoder/CreatePipeline.json",
+    "elastictranscoder:CreatePreset": "/json/elastictranscoder/CreatePreset.json",
+    "elastictranscoder:DeletePipeline": "/json/elastictranscoder/DeletePipeline.json",
+    "elastictranscoder:DeletePreset": "/json/elastictranscoder/DeletePreset.json",
+    "elastictranscoder:ListJobsByPipeline": "/json/elastictranscoder/ListJobsByPipeline.json",
+    "elastictranscoder:ListJobsByStatus": "/json/elastictranscoder/ListJobsByStatus.json",
+    "elastictranscoder:ListPipelines": "/json/elastictranscoder/ListPipelines.json",
+    "elastictranscoder:ListPresets": "/json/elastictranscoder/ListPresets.json",
+    "elastictranscoder:ReadJob": "/json/elastictranscoder/ReadJob.json",
+    "elastictranscoder:ReadPipeline": "/json/elastictranscoder/ReadPipeline.json",
+    "elastictranscoder:ReadPreset": "/json/elastictranscoder/ReadPreset.json",
+    "elastictranscoder:TestRole": "/json/elastictranscoder/TestRole.json",
+    "elastictranscoder:UpdatePipeline": "/json/elastictranscoder/UpdatePipeline.json",
+    "elastictranscoder:UpdatePipelineNotifications": "/json/elastictranscoder/UpdatePipelineNotifications.json",
+    "elastictranscoder:UpdatePipelineStatus": "/json/elastictranscoder/UpdatePipelineStatus.json"
+}

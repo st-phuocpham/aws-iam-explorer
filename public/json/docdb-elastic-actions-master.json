@@ -1,0 +1,21 @@
+{
+    "docdb-elastic:ApplyPendingMaintenanceAction": "/json/docdb-elastic/ApplyPendingMaintenanceAction.json",
+    "docdb-elastic:CopyClusterSnapshot": "/json/docdb-elastic/CopyClusterSnapshot.json",
+    "docdb-elastic:CreateCluster": "/json/docdb-elastic/CreateCluster.json",
+    "docdb-elastic:CreateClusterSnapshot": "/json/docdb-elastic/CreateClusterSnapshot.json",
+    "docdb-elastic:DeleteCluster": "/json/docdb-elastic/DeleteCluster.json",
+    "docdb-elastic:DeleteClusterSnapshot": "/json/docdb-elastic/DeleteClusterSnapshot.json",
+    "docdb-elastic:GetCluster": "/json/docdb-elastic/GetCluster.json",
+    "docdb-elastic:GetClusterSnapshot": "/json/docdb-elastic/GetClusterSnapshot.json",
+    "docdb-elastic:GetPendingMaintenanceAction": "/json/docdb-elastic/GetPendingMaintenanceAction.json",
+    "docdb-elastic:ListClusterSnapshots": "/json/docdb-elastic/ListClusterSnapshots.json",
+    "docdb-elastic:ListClusters": "/json/docdb-elastic/ListClusters.json",
+    "docdb-elastic:ListPendingMaintenanceActions": "/json/docdb-elastic/ListPendingMaintenanceActions.json",
+    "docdb-elastic:ListTagsForResource": "/json/docdb-elastic/ListTagsForResource.json",
+    "docdb-elastic:RestoreClusterFromSnapshot": "/json/docdb-elastic/RestoreClusterFromSnapshot.json",
+    "docdb-elastic:StartCluster": "/json/docdb-elastic/StartCluster.json",
+    "docdb-elastic:StopCluster": "/json/docdb-elastic/StopCluster.json",
+    "docdb-elastic:TagResource": "/json/docdb-elastic/TagResource.json",
+    "docdb-elastic:UntagResource": "/json/docdb-elastic/UntagResource.json",
+    "docdb-elastic:UpdateCluster": "/json/docdb-elastic/UpdateCluster.json"
+}

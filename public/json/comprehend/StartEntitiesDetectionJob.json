@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:comprehend:${Region}:${Account}:entities-detection-job/${JobId}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:entity-recognizer/${EntityRecognizerName}",
+        "arn:${Partition}:comprehend:${Region}:${Account}:flywheel/${FlywheelName}"
+    ]
+}

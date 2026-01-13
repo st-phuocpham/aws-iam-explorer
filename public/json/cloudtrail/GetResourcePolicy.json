@@ -1,0 +1,8 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:cloudtrail:${Region}:${Account}:channel/${ChannelId}",
+        "arn:${Partition}:cloudtrail:${Region}:${Account}:dashboard/${DashboardName}",
+        "arn:${Partition}:cloudtrail:${Region}:${Account}:eventdatastore/${EventDataStoreId}"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:route53-recovery-control::${Account}:cluster/${ResourceId}",
+        "arn:${Partition}:route53-recovery-control::${Account}:controlpanel/${ControlPanelId}",
+        "arn:${Partition}:route53-recovery-control::${Account}:controlpanel/${ControlPanelId}/safetyrule/${SafetyRuleId}"
+    ]
+}

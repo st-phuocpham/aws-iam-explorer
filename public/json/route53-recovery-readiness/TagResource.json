@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:route53-recovery-readiness::${Account}:cell/${ResourceId}",
+        "arn:${Partition}:route53-recovery-readiness::${Account}:readiness-check/${ResourceId}",
+        "arn:${Partition}:route53-recovery-readiness::${Account}:recovery-group/${ResourceId}",
+        "arn:${Partition}:route53-recovery-readiness::${Account}:resource-set/${ResourceId}"
+    ]
+}

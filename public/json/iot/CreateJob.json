@@ -1,0 +1,11 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:iot:${Region}:${Account}:job/${JobId}",
+        "arn:${Partition}:iot:${Region}:${Account}:thing/${ThingName}",
+        "arn:${Partition}:iot:${Region}:${Account}:thinggroup/${ThingGroupName}",
+        "arn:${Partition}:iot:${Region}:${Account}:jobtemplate/${JobTemplateId}",
+        "arn:${Partition}:iot:${Region}:${Account}:package/${PackageName}",
+        "arn:${Partition}:iot:${Region}:${Account}:package/${PackageName}/version/${VersionName}"
+    ]
+}

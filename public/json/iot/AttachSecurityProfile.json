@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:iot:${Region}:${Account}:securityprofile/${SecurityProfileName}",
+        "arn:${Partition}:iot:${Region}:${Account}:custommetric/${MetricName}",
+        "arn:${Partition}:iot:${Region}:${Account}:dimension/${DimensionName}",
+        "arn:${Partition}:iot:${Region}:${Account}:thinggroup/${ThingGroupName}"
+    ]
+}

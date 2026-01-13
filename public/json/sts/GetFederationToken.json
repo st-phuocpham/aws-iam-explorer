@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:sts::${Account}:federated-user/${FederatedUserName}",
+        "arn:${Partition}:iam::${Account}:user/${UserNameWithPath}"
+    ]
+}

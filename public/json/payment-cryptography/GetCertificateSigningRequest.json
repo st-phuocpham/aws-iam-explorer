@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:payment-cryptography:${Region}:${Account}:alias/${Alias}",
+        "arn:${Partition}:payment-cryptography:${Region}:${Account}:key/${KeyId}"
+    ]
+}

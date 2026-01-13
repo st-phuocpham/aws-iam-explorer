@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:route53:::healthcheck/${Id}",
+        "arn:${Partition}:route53:::hostedzone/${Id}"
+    ]
+}

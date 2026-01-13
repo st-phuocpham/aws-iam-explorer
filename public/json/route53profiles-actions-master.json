@@ -1,0 +1,20 @@
+{
+    "route53profiles:AssociateProfile": "/json/route53profiles/AssociateProfile.json",
+    "route53profiles:AssociateResourceToProfile": "/json/route53profiles/AssociateResourceToProfile.json",
+    "route53profiles:CreateProfile": "/json/route53profiles/CreateProfile.json",
+    "route53profiles:DeleteProfile": "/json/route53profiles/DeleteProfile.json",
+    "route53profiles:DisassociateProfile": "/json/route53profiles/DisassociateProfile.json",
+    "route53profiles:DisassociateResourceFromProfile": "/json/route53profiles/DisassociateResourceFromProfile.json",
+    "route53profiles:GetProfile": "/json/route53profiles/GetProfile.json",
+    "route53profiles:GetProfileAssociation": "/json/route53profiles/GetProfileAssociation.json",
+    "route53profiles:GetProfilePolicy": "/json/route53profiles/GetProfilePolicy.json",
+    "route53profiles:GetProfileResourceAssociation": "/json/route53profiles/GetProfileResourceAssociation.json",
+    "route53profiles:ListProfileAssociations": "/json/route53profiles/ListProfileAssociations.json",
+    "route53profiles:ListProfileResourceAssociations": "/json/route53profiles/ListProfileResourceAssociations.json",
+    "route53profiles:ListProfiles": "/json/route53profiles/ListProfiles.json",
+    "route53profiles:ListTagsForResource": "/json/route53profiles/ListTagsForResource.json",
+    "route53profiles:PutProfilePolicy": "/json/route53profiles/PutProfilePolicy.json",
+    "route53profiles:TagResource": "/json/route53profiles/TagResource.json",
+    "route53profiles:UntagResource": "/json/route53profiles/UntagResource.json",
+    "route53profiles:UpdateProfileResourceAssociation": "/json/route53profiles/UpdateProfileResourceAssociation.json"
+}

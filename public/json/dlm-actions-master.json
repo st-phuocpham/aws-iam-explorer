@@ -1,0 +1,10 @@
+{
+    "dlm:CreateLifecyclePolicy": "/json/dlm/CreateLifecyclePolicy.json",
+    "dlm:DeleteLifecyclePolicy": "/json/dlm/DeleteLifecyclePolicy.json",
+    "dlm:GetLifecyclePolicies": "/json/dlm/GetLifecyclePolicies.json",
+    "dlm:GetLifecyclePolicy": "/json/dlm/GetLifecyclePolicy.json",
+    "dlm:ListTagsForResource": "/json/dlm/ListTagsForResource.json",
+    "dlm:TagResource": "/json/dlm/TagResource.json",
+    "dlm:UntagResource": "/json/dlm/UntagResource.json",
+    "dlm:UpdateLifecyclePolicy": "/json/dlm/UpdateLifecyclePolicy.json"
+}

@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:odb:${Region}:${Account}:cloud-exadata-infrastructure/${CloudExadataInfrastructureId}",
+        "arn:${Partition}:odb:${Region}:${Account}:odb-network/${OdbNetworkId}"
+    ]
+}

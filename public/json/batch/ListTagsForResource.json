@@ -1,0 +1,13 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:batch:${Region}:${Account}:compute-environment/${ComputeEnvironmentName}",
+        "arn:${Partition}:batch:${Region}:${Account}:consumable-resource/${ConsumableResourceName}",
+        "arn:${Partition}:batch:${Region}:${Account}:job/${JobId}",
+        "arn:${Partition}:batch:${Region}:${Account}:job-definition/${JobDefinitionName}:${Revision}",
+        "arn:${Partition}:batch:${Region}:${Account}:job-queue/${JobQueueName}",
+        "arn:${Partition}:batch:${Region}:${Account}:scheduling-policy/${SchedulingPolicyName}",
+        "arn:${Partition}:batch:${Region}:${Account}:service-environment/${ServiceEnvironmentName}",
+        "arn:${Partition}:batch:${Region}:${Account}:service-job/${JobId}"
+    ]
+}

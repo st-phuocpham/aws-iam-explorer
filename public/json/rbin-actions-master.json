@@ -1,0 +1,12 @@
+{
+    "rbin:CreateRule": "/json/rbin/CreateRule.json",
+    "rbin:DeleteRule": "/json/rbin/DeleteRule.json",
+    "rbin:GetRule": "/json/rbin/GetRule.json",
+    "rbin:ListRules": "/json/rbin/ListRules.json",
+    "rbin:ListTagsForResource": "/json/rbin/ListTagsForResource.json",
+    "rbin:LockRule": "/json/rbin/LockRule.json",
+    "rbin:TagResource": "/json/rbin/TagResource.json",
+    "rbin:UnlockRule": "/json/rbin/UnlockRule.json",
+    "rbin:UntagResource": "/json/rbin/UntagResource.json",
+    "rbin:UpdateRule": "/json/rbin/UpdateRule.json"
+}

@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:connect:${Region}:aws:view/${ViewId}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/view/${ViewId}",
+        "arn:${Partition}:connect:${Region}:aws:view/${ViewId}:${ViewQualifier}",
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/view/${ViewId}:${ViewQualifier}"
+    ]
+}

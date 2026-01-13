@@ -1,0 +1,13 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:spot-instances-request/${SpotInstanceRequestId}",
+        "arn:${Partition}:ec2:${Region}::image/${ImageId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:key-pair/${KeyPairName}",
+        "arn:${Partition}:ec2:${Region}:${Account}:network-interface/${NetworkInterfaceId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:placement-group/${PlacementGroupName}",
+        "arn:${Partition}:ec2:${Region}:${Account}:security-group/${SecurityGroupId}",
+        "arn:${Partition}:ec2:${Region}::snapshot/${SnapshotId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:subnet/${SubnetId}"
+    ]
+}

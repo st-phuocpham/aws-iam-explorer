@@ -1,0 +1,9 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:identitystore:::group/${GroupId}",
+        "arn:${Partition}:identitystore:::membership/${MembershipId}",
+        "arn:${Partition}:identitystore::${Account}:identitystore/${IdentityStoreId}",
+        "arn:${Partition}:identitystore:::user/${UserId}"
+    ]
+}

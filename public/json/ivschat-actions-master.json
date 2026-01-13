@@ -1,0 +1,19 @@
+{
+    "ivschat:CreateChatToken": "/json/ivschat/CreateChatToken.json",
+    "ivschat:CreateLoggingConfiguration": "/json/ivschat/CreateLoggingConfiguration.json",
+    "ivschat:CreateRoom": "/json/ivschat/CreateRoom.json",
+    "ivschat:DeleteLoggingConfiguration": "/json/ivschat/DeleteLoggingConfiguration.json",
+    "ivschat:DeleteMessage": "/json/ivschat/DeleteMessage.json",
+    "ivschat:DeleteRoom": "/json/ivschat/DeleteRoom.json",
+    "ivschat:DisconnectUser": "/json/ivschat/DisconnectUser.json",
+    "ivschat:GetLoggingConfiguration": "/json/ivschat/GetLoggingConfiguration.json",
+    "ivschat:GetRoom": "/json/ivschat/GetRoom.json",
+    "ivschat:ListLoggingConfigurations": "/json/ivschat/ListLoggingConfigurations.json",
+    "ivschat:ListRooms": "/json/ivschat/ListRooms.json",
+    "ivschat:ListTagsForResource": "/json/ivschat/ListTagsForResource.json",
+    "ivschat:SendEvent": "/json/ivschat/SendEvent.json",
+    "ivschat:TagResource": "/json/ivschat/TagResource.json",
+    "ivschat:UntagResource": "/json/ivschat/UntagResource.json",
+    "ivschat:UpdateLoggingConfiguration": "/json/ivschat/UpdateLoggingConfiguration.json",
+    "ivschat:UpdateRoom": "/json/ivschat/UpdateRoom.json"
+}

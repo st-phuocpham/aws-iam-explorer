@@ -1,0 +1,7 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:route53profiles:${Region}:${Account}:profile/${ResourceId}",
+        "arn:${Partition}:route53profiles:${Region}:${Account}:profile-association/${ResourceId}"
+    ]
+}

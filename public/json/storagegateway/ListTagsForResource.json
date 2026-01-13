@@ -1,0 +1,9 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:storagegateway:${Region}:${Account}:gateway/${GatewayId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:share/${ShareId}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:tape/${TapeBarcode}",
+        "arn:${Partition}:storagegateway:${Region}:${Account}:gateway/${GatewayId}/volume/${VolumeId}"
+    ]
+}

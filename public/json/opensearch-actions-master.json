@@ -1,0 +1,12 @@
+{
+    "opensearch:ApplicationAccessAll": "/json/opensearch/ApplicationAccessAll.json",
+    "opensearch:CancelAutoOptimizeJob": "/json/opensearch/CancelAutoOptimizeJob.json",
+    "opensearch:CancelDirectQuery": "/json/opensearch/CancelDirectQuery.json",
+    "opensearch:DeleteAutoOptimizeJob": "/json/opensearch/DeleteAutoOptimizeJob.json",
+    "opensearch:GetAutoOptimizeJob": "/json/opensearch/GetAutoOptimizeJob.json",
+    "opensearch:GetDirectQuery": "/json/opensearch/GetDirectQuery.json",
+    "opensearch:GetDirectQueryResult": "/json/opensearch/GetDirectQueryResult.json",
+    "opensearch:ListAutoOptimizeJobs": "/json/opensearch/ListAutoOptimizeJobs.json",
+    "opensearch:StartDirectQuery": "/json/opensearch/StartDirectQuery.json",
+    "opensearch:SubmitAutoOptimizeJob": "/json/opensearch/SubmitAutoOptimizeJob.json"
+}

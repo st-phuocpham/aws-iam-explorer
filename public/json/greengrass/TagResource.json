@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:greengrass:${Region}:${Account}:components:${ComponentName}",
+        "arn:${Partition}:greengrass:${Region}:${Account}:components:${ComponentName}:versions:${ComponentVersion}",
+        "arn:${Partition}:greengrass:${Region}:${Account}:coreDevices:${CoreDeviceThingName}",
+        "arn:${Partition}:greengrass:${Region}:${Account}:deployments:${DeploymentId}"
+    ]
+}

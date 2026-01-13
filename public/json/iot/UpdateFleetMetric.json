@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:iot:${Region}:${Account}:fleetmetric/${FleetMetricName}",
+        "arn:${Partition}:iot:${Region}:${Account}:index/${IndexName}"
+    ]
+}

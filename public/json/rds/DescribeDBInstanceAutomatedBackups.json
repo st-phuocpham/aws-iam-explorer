@@ -1,0 +1,7 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:rds:${Region}:${Account}:auto-backup:${DbInstanceAutomatedBackupId}",
+        "arn:${Partition}:rds:${Region}:${Account}:db:${DbInstanceName}"
+    ]
+}

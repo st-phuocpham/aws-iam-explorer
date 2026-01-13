@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:iam::${Account}:role/${RoleName}",
+        "arn:${Partition}:ssm:${Region}:${Account}:managed-instance/${InstanceId}"
+    ]
+}

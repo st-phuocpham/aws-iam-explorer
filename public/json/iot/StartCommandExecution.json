@@ -1,0 +1,8 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:iot:${Region}:${Account}:command/${CommandId}",
+        "arn:${Partition}:iot:${Region}:${Account}:client/${ClientId}",
+        "arn:${Partition}:iot:${Region}:${Account}:thing/${ThingName}"
+    ]
+}

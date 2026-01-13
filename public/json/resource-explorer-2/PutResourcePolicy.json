@@ -1,0 +1,6 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:resource-explorer-2:${Region}:${Account}:view/${ViewName}/${ViewUuid}"
+    ]
+}

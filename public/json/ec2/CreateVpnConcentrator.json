@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-concentrator/${VpnConcentratorId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:transit-gateway/${TransitGatewayId}"
+    ]
+}

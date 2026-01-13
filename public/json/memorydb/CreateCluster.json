@@ -1,0 +1,10 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:memorydb:${Region}:${Account}:acl/${AclName}",
+        "arn:${Partition}:memorydb:${Region}:${Account}:parametergroup/${ParameterGroupName}",
+        "arn:${Partition}:memorydb:${Region}:${Account}:subnetgroup/${SubnetGroupName}",
+        "arn:${Partition}:memorydb::${Account}:multiregioncluster/${ClusterName}",
+        "arn:${Partition}:memorydb:${Region}:${Account}:snapshot/${SnapshotName}"
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:s3tables:${Region}:${Account}:bucket/${TableBucketName}"
+    ]
+}

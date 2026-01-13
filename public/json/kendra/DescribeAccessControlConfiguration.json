@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:kendra:${Region}:${Account}:index/${IndexId}/access-control-configuration/${AccessControlConfigurationId}",
+        "arn:${Partition}:kendra:${Region}:${Account}:index/${IndexId}"
+    ]
+}

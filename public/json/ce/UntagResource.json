@@ -1,0 +1,8 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:ce::${Account}:anomalymonitor/${Identifier}",
+        "arn:${Partition}:ce::${Account}:anomalysubscription/${Identifier}",
+        "arn:${Partition}:ce::${Account}:costcategory/${Identifier}"
+    ]
+}

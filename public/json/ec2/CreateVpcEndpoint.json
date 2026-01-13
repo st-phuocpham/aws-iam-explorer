@@ -1,0 +1,10 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:vpc/${VpcId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpc-endpoint/${VpcEndpointId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:route-table/${RouteTableId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:security-group/${SecurityGroupId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:subnet/${SubnetId}"
+    ]
+}

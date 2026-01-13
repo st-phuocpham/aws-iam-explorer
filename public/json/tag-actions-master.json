@@ -1,0 +1,11 @@
+{
+    "tag:DescribeReportCreation": "/json/tag/DescribeReportCreation.json",
+    "tag:GetComplianceSummary": "/json/tag/GetComplianceSummary.json",
+    "tag:GetResources": "/json/tag/GetResources.json",
+    "tag:GetTagKeys": "/json/tag/GetTagKeys.json",
+    "tag:GetTagValues": "/json/tag/GetTagValues.json",
+    "tag:ListRequiredTags": "/json/tag/ListRequiredTags.json",
+    "tag:StartReportCreation": "/json/tag/StartReportCreation.json",
+    "tag:TagResources": "/json/tag/TagResources.json",
+    "tag:UntagResources": "/json/tag/UntagResources.json"
+}

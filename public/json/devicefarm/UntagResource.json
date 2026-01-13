@@ -1,0 +1,16 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:devicefarm:${Region}::device:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}::deviceinstance:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:devicepool:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:instanceprofile:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:networkprofile:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:project:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:run:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:session:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:testgrid-project:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:testgrid-session:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:vpceconfiguration:${ResourceId}"
+    ]
+}

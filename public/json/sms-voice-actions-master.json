@@ -1,0 +1,10 @@
+{
+    "sms-voice:CreateConfigurationSet": "/json/sms-voice/CreateConfigurationSet.json",
+    "sms-voice:CreateConfigurationSetEventDestination": "/json/sms-voice/CreateConfigurationSetEventDestination.json",
+    "sms-voice:DeleteConfigurationSet": "/json/sms-voice/DeleteConfigurationSet.json",
+    "sms-voice:DeleteConfigurationSetEventDestination": "/json/sms-voice/DeleteConfigurationSetEventDestination.json",
+    "sms-voice:GetConfigurationSetEventDestinations": "/json/sms-voice/GetConfigurationSetEventDestinations.json",
+    "sms-voice:ListConfigurationSets": "/json/sms-voice/ListConfigurationSets.json",
+    "sms-voice:SendVoiceMessage": "/json/sms-voice/SendVoiceMessage.json",
+    "sms-voice:UpdateConfigurationSetEventDestination": "/json/sms-voice/UpdateConfigurationSetEventDestination.json"
+}

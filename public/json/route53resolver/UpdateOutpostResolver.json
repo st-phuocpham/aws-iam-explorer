@@ -1,0 +1,6 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:route53resolver:${Region}:${Account}:outpost-resolver/${ResourceId}"
+    ]
+}

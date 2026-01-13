@@ -1,0 +1,6 @@
+{
+    "access_level": "list",
+    "resource_arns": [
+        "arn:${Partition}:sagemaker:${Region}:${Account}:model-card/${ModelCardName}"
+    ]
+}

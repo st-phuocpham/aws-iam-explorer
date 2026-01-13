@@ -1,0 +1,12 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:entitlement:${FlowId}:${EntitlementName}",
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:flow:${FlowId}:${FlowName}",
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:output:${OutputId}:${OutputName}",
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:routerInput:${RouterInputId}",
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:routerNetworkInterface:${RouterNetworkInterfaceId}",
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:routerOutput:${RouterOutputId}",
+        "arn:${Partition}:mediaconnect:${Region}:${Account}:source:${SourceId}:${SourceName}"
+    ]
+}

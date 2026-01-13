@@ -1,0 +1,9 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:wellarchitected:${Region}:${Account}:lens/${ResourceId}",
+        "arn:${Partition}:wellarchitected:${Region}:${Account}:profile/${ResourceId}",
+        "arn:${Partition}:wellarchitected:${Region}:${Account}:review-template/${ResourceId}",
+        "arn:${Partition}:wellarchitected:${Region}:${Account}:workload/${ResourceId}"
+    ]
+}

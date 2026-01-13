@@ -1,0 +1,14 @@
+{
+    "bcm-data-exports:CreateExport": "/json/bcm-data-exports/CreateExport.json",
+    "bcm-data-exports:DeleteExport": "/json/bcm-data-exports/DeleteExport.json",
+    "bcm-data-exports:GetExecution": "/json/bcm-data-exports/GetExecution.json",
+    "bcm-data-exports:GetExport": "/json/bcm-data-exports/GetExport.json",
+    "bcm-data-exports:GetTable": "/json/bcm-data-exports/GetTable.json",
+    "bcm-data-exports:ListExecutions": "/json/bcm-data-exports/ListExecutions.json",
+    "bcm-data-exports:ListExports": "/json/bcm-data-exports/ListExports.json",
+    "bcm-data-exports:ListTables": "/json/bcm-data-exports/ListTables.json",
+    "bcm-data-exports:ListTagsForResource": "/json/bcm-data-exports/ListTagsForResource.json",
+    "bcm-data-exports:TagResource": "/json/bcm-data-exports/TagResource.json",
+    "bcm-data-exports:UntagResource": "/json/bcm-data-exports/UntagResource.json",
+    "bcm-data-exports:UpdateExport": "/json/bcm-data-exports/UpdateExport.json"
+}

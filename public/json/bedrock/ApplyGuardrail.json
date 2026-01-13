@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:bedrock:${Region}:${Account}:guardrail/${GuardrailId}",
+        "arn:${Partition}:bedrock:${Region}:${Account}:guardrail-profile/${ResourceId}"
+    ]
+}

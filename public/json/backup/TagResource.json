@@ -1,0 +1,13 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:backup:${Region}:${Account}:backup-plan:${BackupPlanId}",
+        "arn:${Partition}:backup:${Region}:${Account}:backup-vault:${BackupVaultName}",
+        "arn:${Partition}:backup:${Region}:${Account}:framework:${FrameworkName}-${FrameworkId}",
+        "arn:${Partition}:backup:${Region}:${Account}:legal-hold:${LegalHoldId}",
+        "arn:${Partition}:${Vendor}:${Region}:*:${ResourceType}:${RecoveryPointId}",
+        "arn:${Partition}:backup:${Region}:${Account}:report-plan:${ReportPlanName}-${ReportPlanId}",
+        "arn:${Partition}:backup:${Region}:${Account}:restore-testing-plan:${RestoreTestingPlanName}-${RestoreTestingPlanId}",
+        "arn:${Partition}:backup:${Region}:${Account}:tiering-configuration:${TieringConfigurationName}-${TieringConfigurationId}"
+    ]
+}

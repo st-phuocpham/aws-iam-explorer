@@ -1,0 +1,7 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:devicefarm:${Region}:${Account}:testgrid-project:${ResourceId}",
+        "arn:${Partition}:devicefarm:${Region}:${Account}:testgrid-session:${ResourceId}"
+    ]
+}

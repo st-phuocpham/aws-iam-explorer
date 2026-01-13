@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:memorydb:${Region}:${Account}:cluster/${ClusterName}",
+        "arn:${Partition}:memorydb:${Region}:${Account}:user/${UserName}"
+    ]
+}

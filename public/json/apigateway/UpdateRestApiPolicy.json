@@ -1,0 +1,7 @@
+{
+    "access_level": "permissions management",
+    "resource_arns": [
+        "arn:${Partition}:apigateway:${Region}::/restapis/${RestApiId}",
+        "arn:${Partition}:apigateway:${Region}::/restapis"
+    ]
+}

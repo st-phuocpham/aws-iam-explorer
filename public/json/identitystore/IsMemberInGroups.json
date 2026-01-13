@@ -1,0 +1,9 @@
+{
+    "access_level": "read",
+    "resource_arns": [
+        "arn:${Partition}:identitystore:::membership/*",
+        "arn:${Partition}:identitystore:::group/${GroupId}",
+        "arn:${Partition}:identitystore::${Account}:identitystore/${IdentityStoreId}",
+        "arn:${Partition}:identitystore:::user/${UserId}"
+    ]
+}

@@ -1,0 +1,5 @@
+{
+    "execute-api:InvalidateCache": "/json/execute-api/InvalidateCache.json",
+    "execute-api:Invoke": "/json/execute-api/Invoke.json",
+    "execute-api:ManageConnections": "/json/execute-api/ManageConnections.json"
+}

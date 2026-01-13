@@ -1,0 +1,13 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:cloudfront::${Account}:anycast-ip-list/${Id}",
+        "arn:${Partition}:cloudfront::${Account}:connection-function/${Id}",
+        "arn:${Partition}:cloudfront::${Account}:connection-group/${Id}",
+        "arn:${Partition}:cloudfront::${Account}:distribution/${DistributionId}",
+        "arn:${Partition}:cloudfront::${Account}:distribution-tenant/${Id}",
+        "arn:${Partition}:cloudfront::${Account}:streaming-distribution/${DistributionId}",
+        "arn:${Partition}:cloudfront::${Account}:trust-store/${Id}",
+        "arn:${Partition}:cloudfront::${Account}:vpcorigin/${Id}"
+    ]
+}

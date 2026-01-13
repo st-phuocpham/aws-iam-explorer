@@ -1,0 +1,16 @@
+{
+    "application-autoscaling:DeleteScalingPolicy": "/json/application-autoscaling/DeleteScalingPolicy.json",
+    "application-autoscaling:DeleteScheduledAction": "/json/application-autoscaling/DeleteScheduledAction.json",
+    "application-autoscaling:DeregisterScalableTarget": "/json/application-autoscaling/DeregisterScalableTarget.json",
+    "application-autoscaling:DescribeScalableTargets": "/json/application-autoscaling/DescribeScalableTargets.json",
+    "application-autoscaling:DescribeScalingActivities": "/json/application-autoscaling/DescribeScalingActivities.json",
+    "application-autoscaling:DescribeScalingPolicies": "/json/application-autoscaling/DescribeScalingPolicies.json",
+    "application-autoscaling:DescribeScheduledActions": "/json/application-autoscaling/DescribeScheduledActions.json",
+    "application-autoscaling:GetPredictiveScalingForecast": "/json/application-autoscaling/GetPredictiveScalingForecast.json",
+    "application-autoscaling:ListTagsForResource": "/json/application-autoscaling/ListTagsForResource.json",
+    "application-autoscaling:PutScalingPolicy": "/json/application-autoscaling/PutScalingPolicy.json",
+    "application-autoscaling:PutScheduledAction": "/json/application-autoscaling/PutScheduledAction.json",
+    "application-autoscaling:RegisterScalableTarget": "/json/application-autoscaling/RegisterScalableTarget.json",
+    "application-autoscaling:TagResource": "/json/application-autoscaling/TagResource.json",
+    "application-autoscaling:UntagResource": "/json/application-autoscaling/UntagResource.json"
+}

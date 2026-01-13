@@ -1,0 +1,7 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:collaboration/${CollaborationId}",
+        "arn:${Partition}:cleanrooms:${Region}:${Account}:membership/${MembershipId}"
+    ]
+}

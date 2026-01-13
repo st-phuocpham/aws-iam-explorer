@@ -1,0 +1,11 @@
+{
+    "access_level": "write",
+    "resource_arns": [
+        "arn:${Partition}:ec2:${Region}:${Account}:route-table/${RouteTableId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:internet-gateway/${InternetGatewayId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:ipv4pool-ec2/${Ipv4PoolEc2Id}",
+        "arn:${Partition}:ec2:${Region}:${Account}:ipv6pool-ec2/${Ipv6PoolEc2Id}",
+        "arn:${Partition}:ec2:${Region}:${Account}:subnet/${SubnetId}",
+        "arn:${Partition}:ec2:${Region}:${Account}:vpn-gateway/${VpnGatewayId}"
+    ]
+}

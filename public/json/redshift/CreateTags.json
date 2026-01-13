@@ -1,0 +1,19 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:redshift:${Region}:${Account}:cluster:${ClusterName}",
+        "arn:${Partition}:redshift:${Region}:${Account}:eventsubscription:${EventSubscriptionName}",
+        "arn:${Partition}:redshift:${Region}:${Account}:hsmclientcertificate:${HSMClientCertificateId}",
+        "arn:${Partition}:redshift:${Region}:${Account}:hsmconfiguration:${HSMConfigurationId}",
+        "arn:${Partition}:redshift:${Region}:${Account}:integration:${IntegrationIdentifier}",
+        "arn:${Partition}:redshift:${Region}:${Account}:parametergroup:${ParameterGroupName}",
+        "arn:${Partition}:redshift:${Region}:${Account}:securitygroup:${SecurityGroupName}/ec2securitygroup/${Owner}/${Ec2SecurityGroupId}",
+        "arn:${Partition}:redshift:${Region}:${Account}:securitygroupingress:${SecurityGroupName}/cidrip/${IpRange}",
+        "arn:${Partition}:redshift:${Region}:${Account}:securitygroupingress:${SecurityGroupName}/ec2securitygroup/${Owner}/${Ece2SecuritygroupId}",
+        "arn:${Partition}:redshift:${Region}:${Account}:snapshot:${ClusterName}/${SnapshotName}",
+        "arn:${Partition}:redshift:${Region}:${Account}:snapshotcopygrant:${SnapshotCopyGrantName}",
+        "arn:${Partition}:redshift:${Region}:${Account}:snapshotschedule:${ScheduleIdentifier}",
+        "arn:${Partition}:redshift:${Region}:${Account}:subnetgroup:${SubnetGroupName}",
+        "arn:${Partition}:redshift:${Region}:${Account}:usagelimit:${UsageLimitId}"
+    ]
+}

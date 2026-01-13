@@ -1,0 +1,16 @@
+{
+    "access_level": "tagging",
+    "resource_arns": [
+        "arn:${Partition}:gamelift:${Region}::alias/${AliasId}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:build/${BuildId}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:containerfleet/${FleetId}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:containergroupdefinition/${Name}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:fleet/${FleetId}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:gameservergroup/${GameServerGroupName}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:gamesessionqueue/${GameSessionQueueName}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:location/${LocationId}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:matchmakingconfiguration/${MatchmakingConfigurationName}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:matchmakingruleset/${MatchmakingRuleSetName}",
+        "arn:${Partition}:gamelift:${Region}:${Account}:script/${ScriptId}"
+    ]
+}
